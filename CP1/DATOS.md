@@ -6,7 +6,7 @@ Acceso restringido; autorización de reutilización declarada, formalización y 
 |---|---|---|
 | EDAD | Edad, años | T0 |
 | SEXO | Sexo registrado, categórica | T0 |
-| PRIORIDAD | Código de urgencia 1–5 | T0 |
+| PRIORIDAD | Codigo de prioridad registrado en triaje; dominio sujeto a validacion de la cohorte predictiva | T0 |
 | TOPICO_DESTINO | Destino registrado | T0 |
 | HORA_TRIAJE | Hora registrada | T0 |
 | DIA_SEMANA | Día derivado | T0 |
