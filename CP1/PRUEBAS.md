@@ -1,0 +1,5 @@
+# Evidencia técnica CP1 — revisión 1.1, 03/12/2026
+En entorno de preparación Python 3.13.5: 15/15 pruebas unitarias aprobadas y compilación sintáctica de scripts y pruebas correcta. Incluyen acumulación, máscara de respuesta, auditoría de ZIP artificial, rechazo de duplicados y rutas inválidas y evaluación de preflight.
+Auditoría local de las seis fuentes: SHA-256 y CRC correctos, salida 0. No se reejecutó reconstrucción de cohortes.
+Se añadió registro de tokens reales, comprobación de gradientes y adaptadores finitos y advertencia sobre extrapolación de secuencias artificiales cortas. Las comprobaciones se ejecutaron satisfactoriamente en el piloto CPU del 03/12/2026, según el reporte proporcionado por el integrante.
+PC objetivo: diagnóstico, instalación Windows, descarga y piloto completados. Python 3.11.9: 15/15 pruebas aprobadas en 0.012 s (salida de consola proporcionada por el integrante). Ver [resultados](RESULTADOS_PILOTO.md). La prueba unitaria no demuestra compatibilidad QLoRA ni calidad del asistente. La aprobación docente no forma parte de las métricas internas.
