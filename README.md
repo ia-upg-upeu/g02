@@ -1,87 +1,195 @@
-# gXX – Nombre del proyecto
+# g02 – SIAGE-IA
 
-> **Plantilla del proyecto aplicado – Inteligencia Artificial (Especialización en Ciencia de Datos, UPeU).**
-> Reemplacen todo lo que está entre `< >` y borren los bloques de instrucciones (las líneas que empiezan con `>`) a medida que completen cada sección.
+**Sistema Inteligente de Analítica y Gestión de Emergencia basado en Inteligencia Artificial**
 
-| | |
+| Campo | Descripción |
 |---|---|
-| **Grupo** | gXX |
-| **Integrantes** | <Nombre 1 (@usuario1)>, <Nombre 2 (@usuario2)> |
-| **Cliente** | <real o ficticio; si usan una propuesta de caso del profesor, indíquenlo> |
-| **Modalidad** | <texto / imagen / multimodal> |
-| **Estado** | CP1 ☐ · CP2 ☐ · Artículo ☐ · CP3 ☐ · CP4 ☐ · Final ☐ |
+| Grupo | g02 |
+| Integrantes | Manuel Torres Zarate (@Manuel4081) y César Antonio Jara Ortiz |
+| Cliente | Hospital Nacional Guillermo Almenara Irigoyen – EsSalud |
+| Modalidad | Texto – Inteligencia Artificial Generativa |
+| Estado | CP1 presentado para revisión; siguientes etapas pendientes de cierre |
 
 ## 1. Problema y cliente (CP1)
-> ¿Qué problema real resuelven? ¿Quién es el cliente o usuario? ¿Por qué importa? ¿Cómo sabremos que la solución funciona (métricas de éxito)?
 
-<texto>
+El Servicio de Emergencia del Hospital Nacional Guillermo Almenara Irigoyen dispone de información asistencial que permite estudiar el tiempo de permanencia de los pacientes desde el registro del triaje hasta el alta médica en tópicos.
 
-**PEAS del agente/aplicación**
+Como parte de una investigación previa, el equipo desarrolló modelos de Machine Learning para estimar la permanencia total desde el triaje (T0) y el tiempo restante después de los primeros 60 minutos de atención (T+60).
+
+Sin embargo, consultar e interpretar estas predicciones requiere conocimientos técnicos especializados. Por ello, proponemos ampliar la investigación existente mediante SIAGE-IA, un sistema que integre los modelos predictivos con inteligencia artificial generativa.
+
+El predictor calculará las estimaciones y el asistente permitirá consultarlas, explicarlas e interpretar sus limitaciones mediante lenguaje natural.
+
+Los beneficiarios serán los responsables de gestión hospitalaria y los profesionales encargados del análisis de información del Servicio de Emergencia.
+
+### Objetivo
+
+Integrar inteligencia artificial generativa a los modelos predictivos de permanencia posterior al triaje, evaluando la fidelidad, relevancia y seguridad de las respuestas generadas.
+
+### Métricas de éxito
+
+- Fidelidad numérica y factual.
+- Exactitud de las respuestas.
+- Relevancia de las explicaciones.
+- Equivalencia con las predicciones originales.
+- Capacidad de abstención ante información insuficiente.
+- Seguridad y protección de datos.
+- Tiempo de respuesta y consumo de recursos.
+
+### PEAS del agente/aplicación
 
 | Desempeño | Entorno | Actuadores | Sensores |
 |---|---|---|---|
-| <métricas> | <dónde opera> | <qué produce> | <qué entradas recibe> |
+| Exactitud, fidelidad, relevancia, seguridad y latencia | Entorno experimental de análisis hospitalario | Respuestas en lenguaje natural, explicaciones y presentación de predicciones | Consultas del usuario, variables predictivas, resultados de los modelos y documentos autorizados |
 
-## 2. Artículo científico base (CP1 · validado por el profesor)
-> Referencia completa, enlace (DOI/arXiv) y, en 3–5 líneas, qué propone el artículo y qué parte se usará en el proyecto.
+## 2. Artículo científico base (CP1)
 
-- **Referencia:** <Autor, A. et al. Título. Venue, año. https://...>
-- **Idea central:** <...>
-- **Qué reproducimos o adaptamos:** <...>
+**Referencia:**
+
+Dettmers, T., Pagnoni, A., Holtzman, A., & Zettlemoyer, L. (2023). QLoRA: Efficient finetuning of quantized LLMs. Advances in Neural Information Processing Systems, 36.
+
+https://arxiv.org/abs/2305.14314
+
+**Idea central:** QLoRA permite adaptar modelos de lenguaje preentrenados mediante cuantización de cuatro bits y adaptadores de bajo rango, reduciendo los requerimientos de memoria.
+
+**Adaptación al proyecto:** se utilizará esta metodología para especializar un modelo generativo en la consulta y explicación de las predicciones hospitalarias. Se complementará con recuperación documental mediante RAG.
+
+La técnica QLoRA se aplicará al modelo generativo, conservando los modelos predictivos originales.
+
+Artículo propuesto, pendiente de validación docente.
+
+### Modelo preentrenado
+
+- Modelo: Qwen2.5-1.5B-Instruct.
+- Licencia: Apache 2.0.
+- Modalidad: generación de texto.
+- Fuente: https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct
+
+### Viabilidad técnica
+
+Se realizó satisfactoriamente un piloto de ajuste fino eficiente mediante QLoRA utilizando CPU.
+
+| Indicador | Resultado experimental |
+|---|---|
+| Procesador | Intel Core i7-10700 |
+| Memoria RAM | 32 GB |
+| GPU dedicada | No utilizada |
+| Ejemplos artificiales del piloto | 8 |
+| Pasos del optimizador | 1 |
+| Parámetros entrenables | 1 089 536 |
+| Memoria máxima del proceso | 5,01 GiB |
+| Tiempo promedio por microbatch | 2,75 segundos |
+| Pruebas unitarias | 15/15 aprobadas |
+
+Estos resultados demuestran viabilidad computacional inicial, no la calidad definitiva del asistente.
 
 ## 3. Datos (CP2)
-> Fuente, licencia, tamaño, partición (entrenamiento/validación/prueba), preprocesamiento y riesgos (privacidad, sesgos).
-> **Los datos completos no van al repositorio**: dejen aquí el enlace y las instrucciones de descarga (ver `data/README.md`).
+
+El proyecto utilizará tres componentes diferenciados:
+
+- Información hospitalaria procedente de la investigación predictiva original.
+- Dataset de instrucciones y respuestas para especializar el modelo generativo.
+- Corpus documental autorizado para RAG.
+
+Los datos hospitalarios completos y los modelos predictivos institucionales no serán publicados en este repositorio.
+
+La preparación, curación, particionamiento y evaluación de los datos corresponden al CP2.
 
 ## 4. Línea base (CP2)
-> Modelo preentrenado elegido (enlace en Hugging Face u otro), cómo se evaluó sin ajuste y resultados.
 
-| Modelo | Métrica 1 | Métrica 2 | Observaciones |
-|---|---|---|---|
-| <modelo base> | | | |
+Se evaluará el modelo Qwen2.5-1.5B-Instruct sin ajuste fino ni RAG como referencia experimental.
+
+La comparación permitirá determinar posteriormente el aporte de cada componente de la solución.
+
+Los resultados del CP2 se incorporarán mediante su correspondiente Pull Request.
 
 ## 5. Mejora sobre la línea base (CP3)
-> Contribución de ajuste o mejora **acordada con el profesor**. No tiene que ser LoRA: puede ser ajuste fino (completo o eficiente), ingeniería de prompts, RAG, aumento o curaduría de datos, destilación, cambio de arquitectura u otra propuesta justificada. Describan qué hicieron, los parámetros principales y la comparación con la línea base. Detalles en `docs/experiments.md`.
 
-- **Mejora acordada:** <descripción y fecha del acuerdo con el profesor>
+Se propone utilizar ajuste fino eficiente mediante QLoRA, sujeto a validación del docente.
 
-| Modelo / versión | Métrica 1 | Métrica 2 | Δ vs. línea base |
-|---|---|---|---|
-| Línea base | | | |
-| Con la mejora | | | |
+Se comparará el modelo base con el modelo especializado mediante condiciones experimentales equivalentes.
 
-## 6. Aplicación con LLM/VLM: RAG y/o agentes (CP4)
-> Arquitectura (diagrama), componentes, herramientas del agente, fuente de documentos del RAG y ejemplos de uso.
+## 6. Aplicación con LLM: RAG y herramientas (CP4)
 
-```
-usuario → app/ → recuperador (RAG) → LLM/VLM → respuesta
-                   └→ herramientas del agente
-```
+### Arquitectura propuesta
 
-## 7. Resultados, riesgos y limitaciones (Final)
-> Resultados finales, análisis de errores, riesgos éticos y de seguridad (privacidad, alucinaciones, sesgos) y limitaciones.
+Usuario → Interfaz web → API → Modelos predictivos T0/T+60 → Qwen especializado → Verificación → Respuesta explicativa.
+
+La recuperación documental mediante RAG proporcionará información de respaldo para las respuestas.
+
+El sistema conservará las estimaciones originales de los modelos predictivos y evitará sustituirlas por cifras generadas libremente.
+
+### Tecnologías propuestas
+
+- Python.
+- Machine Learning.
+- XGBoost.
+- Qwen.
+- QLoRA.
+- RAG.
+- FastAPI.
+- FAISS.
+
+## 7. Resultados, riesgos y limitaciones
+
+El proyecto se desarrolla inicialmente en un entorno experimental.
+
+Los principales riesgos identificados son la generación de información incorrecta, la exposición de datos sensibles, la interpretación inadecuada de las predicciones y las limitaciones computacionales.
+
+SIAGE-IA no sustituirá el criterio médico ni emitirá decisiones clínicas. Su implementación hospitalaria estará condicionada a validación y autorización institucional.
+
+No se afirma que incorporar inteligencia artificial generativa reduzca automáticamente el error de los modelos predictivos.
 
 ## 8. Cómo ejecutar
-```bash
-python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-cp .env.example .env        # completar las variables (nunca subir .env)
-python -m pytest             # pruebas rápidas
-python app/app.py            # interfaz de demostración
-```
 
-## 9. Informe final (Final)
-- Proyecto en Overleaf (enlace de lectura): <https://www.overleaf.com/read/...>
-- PDF: `docs/report/final-report.pdf`
+El prototipo técnico del CP1 se encuentra en:
+
+`proyecto/SIAGE_IA/`
+
+Requisitos:
+
+- Python 3.11.9.
+- Windows.
+- Git.
+- Visual Studio Code.
+- Dependencias documentadas en el proyecto.
+
+Los procedimientos de diagnóstico, instalación, pruebas y ejecución del piloto están disponibles en la documentación técnica.
+
+La aplicación integrada definitiva se desarrollará en las siguientes etapas.
+
+## 9. Informe final
+
+El informe científico y el proyecto Overleaf se incorporarán conforme al cronograma académico.
 
 ## 10. Créditos y licencias
-> Modelos, bibliotecas, código de terceros y datos usados, con su licencia. Indiquen claramente qué desarrolló el grupo.
+
+- Universidad Peruana Unión.
+- Especialización en Ciencia de Datos.
+- Curso: Inteligencia Artificial.
+- Docente: Dr. Marcondes Ricarte.
+- Modelo Qwen2.5-1.5B-Instruct: Apache 2.0.
+- Metodología QLoRA: Dettmers et al. (2023).
+- Desarrollo e integración: Grupo 02.
+- Información hospitalaria: acceso institucional restringido.
 
 ## 11. Bitácora de entregas
-| Entrega | PR | Tag | Fecha |
-|---|---|---|---|
-| CP1 | #<n> | `cp1` | |
-| CP2 | | `cp2` | |
-| CP3 | | `cp3` | |
-| CP4 | | `cp4` | |
-| Final | | `final` | |
+
+| Entrega | Fecha programada | Estado |
+|---|---|---|
+| CP1 | 04/12/2026 | Preparado para revisión |
+| CP2 | 11/12/2026 | En desarrollo |
+| Artículo base | 20/12/2026 | Pendiente |
+| CP3 | 25/12/2026 | Pendiente |
+| CP4 | 01/01/2027 | Pendiente |
+| Final | 09/01/2027 | Pendiente |
+
+## Documentación complementaria
+
+- [Propuesta académica CP1](CP1/README.md)
+- [Artículo científico y modelo](CP1/ARTICULO_MODELO.md)
+- [Protocolo experimental](CP1/PROTOCOLO.md)
+- [Resultados del piloto](CP1/RESULTADOS_PILOTO.md)
+- [Presentación](CP1/PRESENTACION.md)
+- [Guion de sustentación](CP1/GUION.md)
+- [Documentación técnica](proyecto/SIAGE_IA/README.md)
