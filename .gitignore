@@ -30,3 +30,32 @@ mlruns/
 # Sistema
 .DS_Store
 Thumbs.db
+
+
+# SIAGE-IA - Local and restricted assets
+**/.venv/
+**/__pycache__/
+**/.pytest_cache/
+**/outputs/
+**/adapter/
+**/adapters/
+**/checkpoints/
+**/models/
+**/logs/
+**/verificacion_fuentes.json
+*.csv
+*.xlsx
+*.parquet
+*.zip
+*.7z
+*.rar
+*.joblib
+*.pkl
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.sql
+*.log
+*.pem
+*.key
