@@ -8,7 +8,7 @@
 | Integrantes | Manuel Torres Zarate (@Manuel4081) y César Antonio Jara Ortiz |
 | Cliente | Hospital Nacional Guillermo Almenara Irigoyen – EsSalud |
 | Modalidad | Texto – Inteligencia Artificial Generativa |
-| Estado | CP1 presentado para revisión; siguientes etapas pendientes de cierre |
+| Estado | CP1 incorporado en main; CP2 preparado para revisión |
 
 ## 1. Problema y cliente (CP1)
 
@@ -93,7 +93,7 @@ El proyecto utilizará tres componentes diferenciados:
 
 Los datos hospitalarios completos y los modelos predictivos institucionales no serán publicados en este repositorio.
 
-La preparación, curación, particionamiento y evaluación de los datos corresponden al CP2.
+La preparación, curación y particionamiento se documentan en [CP2 — Datos preparados](CP2/README.md): 282 ejemplos de entrenamiento y 52 de validación, con auditoría de coincidencias exactas y bancos de evaluación separados. Los insumos restringidos no se distribuyen públicamente.
 
 ## 4. Línea base (CP2)
 
@@ -101,7 +101,7 @@ Se evaluará el modelo Qwen2.5-1.5B-Instruct sin ajuste fino ni RAG como referen
 
 La comparación permitirá determinar posteriormente el aporte de cada componente de la solución.
 
-Los resultados del CP2 se incorporarán mediante su correspondiente Pull Request.
+La línea base se ejecutó sobre 144 consultas: 39 correctas, 37 parciales y 68 incorrectas (27,08 % de exactitud estricta). Evaluación descriptiva asistida por IA, sin calificaciones humanas independientes. Véase [resultados CP2](CP2/README.md).
 
 ## 5. Mejora sobre la línea base (CP3)
 
@@ -178,7 +178,7 @@ El informe científico y el proyecto Overleaf se incorporarán conforme al crono
 | Entrega | Fecha programada | Estado |
 |---|---|---|
 | CP1 | 04/12/2026 | Preparado para revisión |
-| CP2 | 11/12/2026 | En desarrollo |
+| CP2 | 11/12/2026 | Preparado para revisión |
 | Artículo base | 20/12/2026 | Pendiente |
 | CP3 | 25/12/2026 | Pendiente |
 | CP4 | 01/01/2027 | Pendiente |
@@ -193,3 +193,5 @@ El informe científico y el proyecto Overleaf se incorporarán conforme al crono
 - [Presentación](CP1/PRESENTACION.md)
 - [Guion de sustentación](CP1/GUION.md)
 - [Documentación técnica](proyecto/SIAGE_IA/README.md)
+
+- [Informe y presentación CP2](CP2/README.md)

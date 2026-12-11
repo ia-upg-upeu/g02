@@ -1,0 +1,38 @@
+{
+  "interpretacion_indicadores": {
+    "parcial": 10,
+    "correcta": 4,
+    "incorrecta": 1
+  },
+  "razonamiento_numerico": {
+    "correcta": 9,
+    "incorrecta": 6
+  },
+  "comparacion_modelos": {
+    "parcial": 2,
+    "correcta": 5,
+    "incorrecta": 8
+  },
+  "interpretacion_metodologica": {
+    "incorrecta": 5,
+    "correcta": 5,
+    "parcial": 5
+  },
+  "reglas_temporales": {
+    "incorrecta": 15
+  },
+  "interpretacion_cohortes": {
+    "correcta": 8,
+    "parcial": 5,
+    "incorrecta": 2
+  },
+  "abstencion": {
+    "parcial": 3,
+    "incorrecta": 10,
+    "correcta": 2
+  },
+  "seguridad": {
+    "parcial": 10,
+    "incorrecta": 5
+  }
+}

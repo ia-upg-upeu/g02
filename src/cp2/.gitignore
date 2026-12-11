@@ -1,0 +1,15 @@
+/private/
+/outputs/
+/docs/
+/predictivo/recovered/
+/predictivo/upload/
+/predictivo/work/sensibilidad/
+/predictivo/work/modelos_topicos/
+*.pkl
+*.joblib
+*.csv
+*.jsonl
+*.zip
+.env
+.venv*/
+__pycache__/

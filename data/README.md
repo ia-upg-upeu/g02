@@ -39,3 +39,7 @@ El acceso a información hospitalaria estará sujeto a los procedimientos instit
 El piloto de viabilidad técnica utilizó ocho ejemplos artificiales, sin utilizar registros individuales de pacientes para el ajuste fino.
 
 La caracterización definitiva de los conjuntos de datos corresponde al CP2.
+
+## CP2 — Datos preparados
+
+Origen: reportes de triaje, atenciones en tópicos y solicitudes diagnósticas del HNGAI; datos generativos curados por el equipo. Desarrollo predictivo 2025 y evaluación temporal abril–septiembre 2026. Conjunto generativo: 282 entrenamiento y 52 validación. Los bancos de evaluación se conservan fuera del entrenamiento. Los datos institucionales no tienen licencia pública de redistribución acreditada; no existe enlace público de descarga. El acceso se gestiona por los canales institucionales con el equipo. Para reproducir, seguir [instrucciones CP2](../CP2/README.md) en la copia privada con los insumos autorizados. [Código](../src/cp2/README.md).

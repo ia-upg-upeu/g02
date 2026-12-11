@@ -1,0 +1,51 @@
+[
+  {
+    "archivo": "2025.zip",
+    "sha256": "a3842ecf3e8745bd52bab2c2c05f95db8f7347221594d79e1b9bc63ed9c5d931",
+    "coincide_inventario": true,
+    "entradas_zip": 8,
+    "alcance": "prior_inventory"
+  },
+  {
+    "archivo": "Laboratorio.zip",
+    "sha256": "7c1f746cda5e5380aa875f552777baa2533e645ba1668aff39a313c29b2ff2fb",
+    "coincide_inventario": true,
+    "entradas_zip": 16,
+    "alcance": "prior_inventory"
+  },
+  {
+    "archivo": "Imagenologia.zip",
+    "sha256": "772fec743dffcac08ce6430df8ae6583137ef3ed9fd41bab84c11e4018987357",
+    "coincide_inventario": true,
+    "entradas_zip": 16,
+    "alcance": "prior_inventory"
+  },
+  {
+    "archivo": "2026_2.zip",
+    "sha256": "a1f0441050380c9a0c08293ad062d4285ab72ccab1b86b723aacd6cc7449ffa8",
+    "coincide_inventario": true,
+    "entradas_zip": 2,
+    "alcance": "prior_inventory"
+  },
+  {
+    "archivo": "Examenes.zip",
+    "sha256": "90a75edc4d2ddba8a490e62dc3767889a74976b682e6a056a0c60934c63c1a77",
+    "coincide_inventario": true,
+    "entradas_zip": 2,
+    "alcance": "prior_inventory"
+  },
+  {
+    "archivo": "ayd_SolicitudesPorTipoDeExamen_Pat_202611150759.zip",
+    "sha256": "d943fda172c9b0d9c1c85b53799ed96959c0acf8aca867da361e302e33b21a2a",
+    "coincide_inventario": true,
+    "entradas_zip": 1,
+    "alcance": "prior_inventory"
+  },
+  {
+    "archivo": "2026_1.zip",
+    "sha256": "89928595d652ba16648f0f68913fbc53599c767c6e12648855496bb661bf6977",
+    "coincide_inventario": true,
+    "entradas_zip": 2,
+    "alcance": "excluded_from_current_profile_period_not_used"
+  }
+]
