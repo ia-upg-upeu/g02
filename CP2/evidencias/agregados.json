@@ -1,0 +1,128 @@
+{
+  "cutoff": "2026-12-10",
+  "dataset": {
+    "train": 282,
+    "validation": 52,
+    "hashes": {
+      "train": "cd7dac11a645cf980e9378665f3e298c5e5b5319139cf04ef59d7df0c9b5e17a",
+      "validation": "a7470f15f1448f8e4e7617798c664b495df3134474f689753ca4a81365277925"
+    },
+    "historical": 267,
+    "quarantine": 8,
+    "retained": 259,
+    "new": 75,
+    "train_by_capacity": {
+      "reglas_temporales": 29,
+      "seguridad": 19,
+      "metodologia": 43,
+      "cohortes": 26,
+      "indicadores": 52,
+      "razonamiento_numerico": 35,
+      "abstencion": 20,
+      "comparacion_modelos": 58
+    },
+    "validation_by_capacity": {
+      "razonamiento_numerico": 14,
+      "reglas_temporales": 6,
+      "abstencion": 6,
+      "seguridad": 5,
+      "indicadores": 8,
+      "metodologia": 5,
+      "comparacion_modelos": 4,
+      "cohortes": 4
+    }
+  },
+  "cohort": {
+    "stages": [
+      "Filas de triaje (002)",
+      "Claves únicas (DNI + triaje)",
+      "Sin conflicto de atributos; DNI/fecha válidos",
+      "Enlace a secuencia 1",
+      "Destino coincide",
+      "Enlace ≤ 48 h",
+      "Alta médica válida",
+      "Sin alta posterior al siguiente triaje",
+      "Corte de primera atención",
+      "Alta desde Tópicos"
+    ],
+    "2025": [
+      140660,
+      139076,
+      138304,
+      129839,
+      125546,
+      125074,
+      82123,
+      81472,
+      81470,
+      80978
+    ],
+    "2026": [
+      74152,
+      73118,
+      72643,
+      67603,
+      65592,
+      65462,
+      44618,
+      44308,
+      44308,
+      44103
+    ],
+    "T0": {
+      "eligible_2025": 80978,
+      "train": 60507,
+      "selection": 20296,
+      "test_2026": 44103
+    },
+    "T60": {
+      "eligible_2025": 60061,
+      "train": 45147,
+      "selection": 14740,
+      "test_2026": 32644
+    }
+  },
+  "baseline": {
+    "B01": {
+      "n": 120,
+      "counts": {
+        "parcial": 35,
+        "correcta": 33,
+        "incorrecta": 52
+      },
+      "mean_latency": 91.91597995000144,
+      "at_limit": 11,
+      "total_seconds": 11029.917594000173,
+      "prediction_sha256": "b6f083bc296a5f48e5aa1006d233443230e5ead8c6c6779ea58d96779520c2c0"
+    },
+    "B03": {
+      "n": 24,
+      "counts": {
+        "incorrecta": 16,
+        "correcta": 6,
+        "parcial": 2
+      },
+      "mean_latency": 132.42284458749782,
+      "at_limit": 10,
+      "total_seconds": 3178.1482700999477,
+      "prediction_sha256": "7223a524b614d149eb01d73a54a638054288e7f2022de41eadfa86dbec47c9a3"
+    }
+  },
+  "tokenization": {
+    "train": {
+      "n": 282,
+      "median": 232,
+      "max": 421,
+      "over256": 108,
+      "over512": 0
+    },
+    "validation": {
+      "n": 52,
+      "median": 166,
+      "max": 267,
+      "over256": 8,
+      "over512": 0
+    }
+  },
+  "limitations": "Evaluación descriptiva asistida por IA; no evaluación externa, no validación clínica. Los recuentos hospitalarios agregados se deben revisar según política institucional antes de publicar."
+}

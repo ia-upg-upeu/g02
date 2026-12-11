@@ -40,3 +40,12 @@ Las evidencias correspondientes a las etapas posteriores serán incorporadas med
 ## Evidencia complementaria
 
 [Resultados experimentales del piloto CP1](../CP1/RESULTADOS_PILOTO.md)
+
+## CP2 — Resultados
+
+| Banco | n | Correctas | Parciales | Incorrectas | Exactitud estricta |
+|---|---:|---:|---:|---:|---:|
+| B01 | 120 | 33 | 35 | 52 | 27,50 % |
+| B03 | 24 | 6 | 2 | 16 | 25,00 % |
+
+Modelo base Qwen2.5-1.5B-Instruct, sin ajuste fino ni RAG. Evaluación descriptiva asistida por IA. B01/B03 son bancos exploratorios expuestos; no constituyen prueba independiente. Prevuelo de 491 tokens: un paso sintético, RSS máxima 5,0116 GiB. [Evidencias y configuración](../CP2/README.md).

@@ -1,0 +1,39 @@
+{
+  "snapshot": "R1_inmutable",
+  "retained_unchanged": 259,
+  "quarantined": 8,
+  "new_records": 75,
+  "new_model_based_checked": 56,
+  "new_policy_assisted_review": 19,
+  "counts": {
+    "train": 282,
+    "validation": 52,
+    "B01": 120,
+    "B03": 24
+  },
+  "unique_text_inputs": {
+    "train": 282,
+    "validation": 52,
+    "B01": 120,
+    "B03": 22
+  },
+  "group_counts": {
+    "train": 45,
+    "validation": 28,
+    "B01": 40,
+    "B03": 24
+  },
+  "exact_context_overlap_across_sets": 0,
+  "exact_prompt_overlap_across_sets": 0,
+  "model_feature_vector_overlap_across_sets": 0,
+  "B03_repeated_prompt_groups": [
+    [
+      "B03-17",
+      "B03-18",
+      "B03-23"
+    ]
+  ],
+  "corpus_candidate_chunks": 31,
+  "long_reference_substring_hits_in_corpus": 0,
+  "limitations": "Checks of exact inputs and actual predictor feature vectors, not proof of semantic independence. Shared policies and template patterns are intentional transferable abilities. B01/B03 artificial and exposed; no clinical validation. No automatic authorization."
+}

@@ -1,0 +1,45 @@
+{
+  "method": "TF-IDF character ngrams 3–5, min_df 2, cosine, heuristic threshold 0.80",
+  "pairs": [
+    {
+      "left": "train",
+      "right": "validation",
+      "pairs_at_0_80": 17,
+      "max_cosine": 0.8545021197002078
+    },
+    {
+      "left": "train",
+      "right": "B01",
+      "pairs_at_0_80": 0,
+      "max_cosine": 0.5015746971543593
+    },
+    {
+      "left": "train",
+      "right": "B03",
+      "pairs_at_0_80": 0,
+      "max_cosine": 0.2956877331050307
+    },
+    {
+      "left": "validation",
+      "right": "B01",
+      "pairs_at_0_80": 0,
+      "max_cosine": 0.5636730452898205
+    },
+    {
+      "left": "validation",
+      "right": "B03",
+      "pairs_at_0_80": 0,
+      "max_cosine": 0.292066738222778
+    },
+    {
+      "left": "B01",
+      "right": "B03",
+      "pairs_at_0_80": 0,
+      "max_cosine": 0.19255246757283628
+    }
+  ],
+  "flagged": 17,
+  "shared_template_pairs": 17,
+  "requires_review": 0,
+  "limitation": "Transfer across numerical inputs from shared templates, not semantic independence or out-of-distribution validation. Lower scores do not prove absence of leakage."
+}

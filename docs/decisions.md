@@ -13,3 +13,12 @@
 | 2026-12-05 | Utilizar el repositorio oficial ia-upg-upeu/g02 | Mantener exclusivamente el repositorio personal | Cumplir el procedimiento académico de entrega y revisión mediante Pull Request. |
 
 Las decisiones metodológicas están sujetas a la revisión del docente y a la validación experimental correspondiente.
+
+## CP2 — Decisiones
+
+- Mantener separados episodios predictivos y ejemplos generativos; usar variables disponibles en cada horizonte.
+- Congelar 282 ejemplos de entrenamiento y 52 de validación; separar bancos de evaluación y registrar hashes.
+- Mantener las calificaciones históricas asistidas por IA y declarar sus límites; no atribuir revisión independiente.
+- Conservar el límite de 512 tokens para evitar truncamiento de las secuencias auditadas.
+
+[Detalle metodológico](../CP2/README.md).
