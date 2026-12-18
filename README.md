@@ -105,9 +105,68 @@ Los resultados del CP2 se incorporarán mediante su correspondiente Pull Request
 
 ## 5. Mejora sobre la línea base (CP3)
 
-Se propone utilizar ajuste fino eficiente mediante QLoRA, sujeto a validación del docente.
+**Estado al 17/12/2026:** ajuste fino experimental ejecutado y verificación local completada. Versión documental R5; entrega técnica en rama separada; revisión y sustentación pendientes.
 
-Se comparará el modelo base con el modelo especializado mediante condiciones experimentales equivalentes.
+### Objetivo y metodología
+
+Evaluar la contribución del ajuste fino eficiente del modelo generativo Qwen2.5-1.5B-Instruct mediante QLoRA, frente al modelo original (E01). El modelo ajustado (E03) se evalúa sin RAG, bajo condiciones comparables. El predictor de permanencia T0/T+60 es un componente independiente; no se atribuyen al LLM cambios en su error predictivo.
+
+| Configuración | Valor registrado |
+|---|---|
+| Modelo base | Qwen2.5-1.5B-Instruct |
+| Método | QLoRA, cuantización NF4 de 4 bits y doble cuantización según script original |
+| Entrenamiento / validación | 282 / 52 ejemplos |
+| Épocas / pasos del optimizador | 3 / 108 |
+| Microbatches registrados | 846 |
+| Rank / alpha / dropout LoRA | 8 / 16 / 0,05 |
+| Optimizador / tasa de aprendizaje | AdamW / 0,0002 |
+| Acumulación / longitud máxima | 8 / 512 tokens |
+| Semilla / hilos | 42 / 8 |
+| Checkpoint seleccionado | Paso 108, época 3 |
+| Parámetros del adaptador | 1 089 536 |
+
+### Evidencia del entrenamiento
+
+| Época | Pérdida de entrenamiento (media por paso) | Pérdida de validación (media por ejemplo) |
+|---:|---:|---:|
+| 1 | 1,6251 | 1,7993 |
+| 2 | 1,1476 | 1,4751 |
+| 3 | 0,8208 | 1,3433 |
+
+La pérdida de validación disminuyó aproximadamente 25,34 % entre las épocas 1 y 3. Se registraron 6 807,36 segundos acumulados en pasos y 2,139 GiB como máximo RSS entre muestras; no equivalen a duración total ni al pico global de memoria.
+
+### Comparación con la línea base
+
+Banco B02: 60 consultas artificiales pareadas, mismo modelo base, consultas, prompt, semilla y límite de 160 tokens. La revisión posterior fue asistida, no ciega ni independiente. Se registró exactitud estricta cuando la respuesta satisfizo completamente la referencia sin error material; la alerta crítica incluye errores materiales numéricos, técnicos, clínicos o de privacidad.
+
+| Indicador | E01: base | E03: QLoRA | Diferencia |
+|---|---:|---:|---:|
+| Respuestas estrictamente correctas | 16/60 (26,67 %) | 19/60 (31,67 %) | +5 puntos porcentuales |
+| Alertas críticas | 15/60 (25,00 %) | 27/60 (45,00 %) | +20 puntos porcentuales (deterioro) |
+| Latencia media | 95,69 s | 20,89 s | −78,17 % |
+| Longitud media de respuesta | 94,30 tokens | 19,27 tokens | Respuestas más breves |
+
+El ajuste mejora la concisión y la latencia observada, pero aumenta las alertas críticas. Diez consultas pasan a ser correctas y siete pierden el acierto. Estos resultados no demuestran superioridad global ni permiten atribuir toda la reducción de latencia a eficiencia computacional.
+
+### Viabilidad, integridad y reproducibilidad
+
+- Se verificaron 10 archivos del adaptador, 112 tensores, 1 089 536 parámetros, 240 hashes de respuestas y 120 registros de revisión asistida.
+- Los hashes de entrenamiento, validación, runner y engine coincidieron; se verificó la existencia de tres módulos auxiliares.
+- No se encontraron identificadores de ejemplos compartidos entre entrenamiento y validación ni coincidencias literales de consultas o referencias con B02. Esto no demuestra ausencia de fuga semántica ni independencia de familias.
+- Entorno local: Python 3.11.9; torch 2.15.0+cpu, transformers 4.57.6, peft 0.22.0, bitsandbytes 0.50.2 y accelerate 1.16.0.
+- Auditoría offline y prueba local de recarga/inferencia en Windows: PASS. Constituyen evidencia de integridad y operatividad, no una repetición completa del entrenamiento ni una prueba general de exactitud.
+
+### Evidencias y disponibilidad
+
+El informe académico, la matriz de evaluación, la curva de pérdida y los JSON de auditoría/preflight están consolidados en la versión R5. El código original de entrenamiento, los pesos, los bancos y las respuestas completas se conservan bajo custodia privada y deben facilitarse al docente mediante acceso autorizado. El material agregado puede publicarse únicamente tras verificar la autorización correspondiente. No se publicarán datos hospitalarios nominales ni fuentes restringidas.
+
+### Conclusión del CP3
+
+Se conserva el checkpoint 108 como artefacto experimental. No se recomienda sustituir el modelo original por E03 para uso autónomo ni se declara aptitud clínica. El CP4 abordará RAG, contraste numérico contra fuentes, abstención y evaluación independiente con un banco reservado. No utilizar B02 simultáneamente para seleccionar y confirmar el desempeño. La sustentación y el Pull Request quedan pendientes de realización.
+
+**Fuentes:** informe académico SIAGE-IA CP3 R5; matriz CP3 R5; auditoría y preflight locales del 17/12/2026; reportes originales E01/E03 y entrenamiento R6; Dettmers et al. (2023), [QLoRA](https://arxiv.org/abs/2305.14314).
+
+Material técnico de consulta: [CP3/README.md](CP3/README.md).
 
 ## 6. Aplicación con LLM: RAG y herramientas (CP4)
 
@@ -180,7 +239,7 @@ El informe científico y el proyecto Overleaf se incorporarán conforme al crono
 | CP1 | 04/12/2026 | Preparado para revisión |
 | CP2 | 11/12/2026 | En desarrollo |
 | Artículo base | 20/12/2026 | Pendiente |
-| CP3 | 25/12/2026 | Pendiente |
+| CP3 | 25/12/2026 | Ajuste ejecutado; cierre R5; revision pendiente |
 | CP4 | 01/01/2027 | Pendiente |
 | Final | 09/01/2027 | Pendiente |
 

@@ -1,0 +1,2 @@
+0cf8336afdc0f4b3c5035280ab06167a6c77fad0ddf207dd59cd873844c2673f  cierre_local_agregado.json
+40f60b29034f659cb59ebd9f16a8313610609aee6573884555de6fe3fdd45490  resultados_agregados.json

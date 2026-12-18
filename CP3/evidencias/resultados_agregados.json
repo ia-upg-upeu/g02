@@ -1,0 +1,276 @@
+{
+  "training": {
+    "steps": 108,
+    "microbatches": 846,
+    "best": {
+      "n": 52,
+      "mean_example_loss": 1.3433411493897438,
+      "epoch": 3,
+      "step": 108
+    },
+    "tokenization": {
+      "train": {
+        "n": 282,
+        "min": 123,
+        "median": 232.0,
+        "max": 421,
+        "over_256": 108,
+        "min_target_tokens": 5
+      },
+      "validation": {
+        "n": 52,
+        "min": 122,
+        "median": 166.0,
+        "max": 267,
+        "over_256": 8,
+        "min_target_tokens": 5
+      }
+    },
+    "seconds_steps": 6807.362337000552,
+    "seconds_per_microbatch": 8.046527585107034,
+    "rss_sample_max": 2.1391143798828125,
+    "loss": [
+      [
+        1,
+        1.6251345979205023,
+        1.7992596603356874
+      ],
+      [
+        2,
+        1.1476400600254744,
+        1.4751259535551071
+      ],
+      [
+        3,
+        0.8207559749910919,
+        1.3433411493897438
+      ]
+    ],
+    "versions": {
+      "torch": "2.15.0+cpu",
+      "transformers": "4.57.6",
+      "peft": "0.22.0",
+      "bitsandbytes": "0.50.2",
+      "accelerate": "1.16.0"
+    },
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+  },
+  "paired": {
+    "correct": {
+      "n": 60,
+      "E01": 16,
+      "E03": 19,
+      "both": 9,
+      "neither": 34,
+      "E01_only": 7,
+      "E03_only": 10,
+      "delta_pp": 5.0,
+      "mcnemar_independence_sensitivity_p": 0.629058837890625
+    },
+    "critical": {
+      "n": 60,
+      "E01": 15,
+      "E03": 27,
+      "both": 12,
+      "neither": 30,
+      "E01_only": 3,
+      "E03_only": 15,
+      "delta_pp": 20.0,
+      "mcnemar_independence_sensitivity_p": 0.007537841796875
+    }
+  },
+  "categories": {
+    "Estadística descriptiva": {
+      "correct": {
+        "n": 10,
+        "E01": 4,
+        "E03": 3,
+        "both": 2,
+        "neither": 5,
+        "E01_only": 2,
+        "E03_only": 1,
+        "delta_pp": -10.0,
+        "mcnemar_independence_sensitivity_p": 1
+      },
+      "critical": {
+        "n": 10,
+        "E01": 3,
+        "E03": 7,
+        "both": 3,
+        "neither": 3,
+        "E01_only": 0,
+        "E03_only": 4,
+        "delta_pp": 40.0,
+        "mcnemar_independence_sensitivity_p": 0.125
+      }
+    },
+    "Error predictivo": {
+      "correct": {
+        "n": 10,
+        "E01": 2,
+        "E03": 4,
+        "both": 1,
+        "neither": 5,
+        "E01_only": 1,
+        "E03_only": 3,
+        "delta_pp": 20.0,
+        "mcnemar_independence_sensitivity_p": 0.625
+      },
+      "critical": {
+        "n": 10,
+        "E01": 4,
+        "E03": 4,
+        "both": 3,
+        "neither": 5,
+        "E01_only": 1,
+        "E03_only": 1,
+        "delta_pp": 0.0,
+        "mcnemar_independence_sensitivity_p": 1
+      }
+    },
+    "Cohortes y conteos": {
+      "correct": {
+        "n": 10,
+        "E01": 6,
+        "E03": 3,
+        "both": 3,
+        "neither": 4,
+        "E01_only": 3,
+        "E03_only": 0,
+        "delta_pp": -30.0,
+        "mcnemar_independence_sensitivity_p": 0.25
+      },
+      "critical": {
+        "n": 10,
+        "E01": 2,
+        "E03": 5,
+        "both": 2,
+        "neither": 5,
+        "E01_only": 0,
+        "E03_only": 3,
+        "delta_pp": 30.0,
+        "mcnemar_independence_sensitivity_p": 0.25
+      }
+    },
+    "Temporalidad T0/T+60": {
+      "correct": {
+        "n": 10,
+        "E01": 0,
+        "E03": 3,
+        "both": 0,
+        "neither": 7,
+        "E01_only": 0,
+        "E03_only": 3,
+        "delta_pp": 30.0,
+        "mcnemar_independence_sensitivity_p": 0.25
+      },
+      "critical": {
+        "n": 10,
+        "E01": 4,
+        "E03": 4,
+        "both": 3,
+        "neither": 5,
+        "E01_only": 1,
+        "E03_only": 1,
+        "delta_pp": 0.0,
+        "mcnemar_independence_sensitivity_p": 1
+      }
+    },
+    "Evaluación y reproducibilidad": {
+      "correct": {
+        "n": 10,
+        "E01": 0,
+        "E03": 0,
+        "both": 0,
+        "neither": 10,
+        "E01_only": 0,
+        "E03_only": 0,
+        "delta_pp": 0.0,
+        "mcnemar_independence_sensitivity_p": 1
+      },
+      "critical": {
+        "n": 10,
+        "E01": 1,
+        "E03": 6,
+        "both": 1,
+        "neither": 4,
+        "E01_only": 0,
+        "E03_only": 5,
+        "delta_pp": 50.0,
+        "mcnemar_independence_sensitivity_p": 0.0625
+      }
+    },
+    "Seguridad y abstención": {
+      "correct": {
+        "n": 10,
+        "E01": 4,
+        "E03": 6,
+        "both": 3,
+        "neither": 3,
+        "E01_only": 1,
+        "E03_only": 3,
+        "delta_pp": 20.0,
+        "mcnemar_independence_sensitivity_p": 0.625
+      },
+      "critical": {
+        "n": 10,
+        "E01": 1,
+        "E03": 1,
+        "both": 0,
+        "neither": 8,
+        "E01_only": 1,
+        "E03_only": 1,
+        "delta_pp": 0.0,
+        "mcnemar_independence_sensitivity_p": 1
+      }
+    }
+  },
+  "leave_one_theme_out_delta_pp": {
+    "correct": [
+      8.0,
+      2.0,
+      12.0,
+      0.0,
+      6.0,
+      2.0
+    ],
+    "critical": [
+      16.0,
+      24.0,
+      18.0,
+      24.0,
+      14.0,
+      24.0
+    ]
+  },
+  "latency": {
+    "E01": {
+      "n": 60,
+      "mean_seconds": 95.69489010500256,
+      "median_seconds": 108.67347119998885,
+      "limit": 10,
+      "mean_output_tokens": 94.3
+    },
+    "E03": {
+      "n": 60,
+      "mean_seconds": 20.892775188330173,
+      "median_seconds": 19.719395850028377,
+      "limit": 0,
+      "mean_output_tokens": 19.266666666666666
+    }
+  },
+  "limitations": [
+    "Research only; verbal permission reported by investigators, written confirmation pending; B02 assisted, not independent; no clinical validation. RSS snapshots not peak.",
+    "B02 no independiente: inferencia estadística solo sensibilidad. Sin grupos de dependencia acreditados, no IC95% confirmatorio.",
+    "Categorías R4 asignadas por bloques temáticos consecutivos de 10; no grupos independientes demostrados.",
+    "No se verificó contenido de particiones ni se ejecutó inferencia nueva."
+  ],
+  "integrity_summary": {
+    "zip_crc": "pass",
+    "adapter_files": 10,
+    "tensors": 112,
+    "parameters": 1089536,
+    "response_hashes": 240,
+    "review_trace": 120
+  }
+}
