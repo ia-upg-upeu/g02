@@ -40,3 +40,64 @@ Las evidencias correspondientes a las etapas posteriores serán incorporadas med
 ## Evidencia complementaria
 
 [Resultados experimentales del piloto CP1](../CP1/RESULTADOS_PILOTO.md)
+
+## CP3 — Ajuste fino QLoRA frente a la línea base
+
+### Configuración observada
+
+| Elemento | Valor |
+|---|---|
+| Modelo | Qwen/Qwen2.5-1.5B-Instruct |
+| Revisión de modelo | `989aa7980e4cf806f80c7fef2b1adb7bc71aa306` |
+| Cuantización | NF4 4 bits, doble cuantización, cómputo float32 |
+| Módulos LoRA | q_proj, v_proj |
+| Rank / alpha / dropout | 8 / 16 / 0,05 |
+| Optimizador | AdamW |
+| Tasa de aprendizaje | 0,0002 |
+| Acumulación / longitud máxima | 8 / 512 tokens |
+| Semilla / hilos | 42 / 8 |
+| Entrenamiento / validación | 282 / 52 ejemplos |
+| Épocas / pasos / microbatches | 3 / 108 / 846 |
+| Parámetros entrenables | 1 089 536 |
+| Checkpoint elegido | 108, época 3 |
+| Entorno | Python 3.11.9, CPU; torch 2.15.0+cpu, transformers 4.57.6, peft 0.22.0, bitsandbytes 0.50.2, accelerate 1.16.0 |
+
+| Época | Pérdida entrenamiento, media por paso | Pérdida validación, media por ejemplo |
+|---|---:|---:|
+| 1 | 1,6251 | 1,7993 |
+| 2 | 1,1476 | 1,4751 |
+| 3 | 0,8208 | 1,3433 |
+
+### Comparación E01 / E03 (sin RAG)
+
+60 consultas artificiales pareadas del banco B02, mismo conjunto de consultas,
+prompt, semilla y límite de 160 tokens. Revisión asistida, no ciega ni independiente.
+
+| Indicador | E01 base | E03 QLoRA | Cambio |
+|---|---:|---:|---:|
+| Exactitud estricta | 16/60 (26,67 %) | 19/60 (31,67 %) | +5 pp |
+| Alertas críticas | 15/60 (25 %) | 27/60 (45 %) | +20 pp (deterioro) |
+| Latencia media | 95,69 s | 20,89 s | -78,17 % |
+| Longitud media | 94,30 tokens | 19,27 tokens | Menor longitud |
+
+### Análisis de errores
+
+Diez consultas ganaron exactitud y siete la perdieron. El aumento de alertas
+críticas impide recomendar E03 como reemplazo autónomo. La menor latencia coincide
+con una reducción de la extensión de salida, por lo que no se atribuye íntegramente
+a eficiencia computacional. La evaluación asistida no sustituye una revisión
+independiente ni demuestra aptitud clínica. CP4 evaluará RAG, fidelidad a fuentes y
+abstención con un banco reservado.
+
+### Trazabilidad
+
+- [Runner original y requisitos](../src/cp3/README.md).
+- [Detalle CP3](../CP3/README.md).
+- [Resultados agregados](../CP3/evidencias/resultados_agregados.json).
+- [Curva de pérdida](../CP3/evidencias/curva_perdida.png).
+- [Matriz R5](../CP3/documentos/CP3_MATRIZ_R5.xlsx).
+- [Diapositivas del artículo base](presentations/base-paper.pdf).
+- [Adaptador R6 en Drive (acceso restringido)](https://drive.google.com/file/d/1a0d-tYTjxBrzsnKhcpyjpyDpuOyy6jLS/view?usp=drivesdk).
+
+Verificación de agregados y preflight local: PASS. Estas pruebas comprueban
+integridad y operatividad, no reproducen el entrenamiento de forma independiente.
