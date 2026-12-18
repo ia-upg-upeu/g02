@@ -8,7 +8,7 @@
 | Integrantes | Manuel Torres Zarate (@Manuel4081) y César Antonio Jara Ortiz |
 | Cliente | Hospital Nacional Guillermo Almenara Irigoyen – EsSalud |
 | Modalidad | Texto – Inteligencia Artificial Generativa |
-| Estado | CP1 presentado para revisión; siguientes etapas pendientes de cierre |
+| Estado | CP3: entrega técnica y documental; revisión docente pendiente |
 
 ## 1. Problema y cliente (CP1)
 
@@ -105,7 +105,7 @@ Los resultados del CP2 se incorporarán mediante su correspondiente Pull Request
 
 ## 5. Mejora sobre la línea base (CP3)
 
-**Estado al 17/12/2026:** ajuste fino experimental ejecutado y verificación local completada. Versión documental R5; entrega técnica en rama separada; revisión y sustentación pendientes.
+**Estado al 17/12/2026:** entrenamiento QLoRA, evaluación comparativa y verificación local completados. Evidencia técnica R5, informe R6 y presentación R8. Entrega académica en esta rama; sustentación y revisión docente pendientes.
 
 ### Objetivo y metodología
 
@@ -158,15 +158,21 @@ El ajuste mejora la concisión y la latencia observada, pero aumenta las alertas
 
 ### Evidencias y disponibilidad
 
-El informe académico, la matriz de evaluación, la curva de pérdida y los JSON de auditoría/preflight están consolidados en la versión R5. El código original de entrenamiento, los pesos, los bancos y las respuestas completas se conservan bajo custodia privada y deben facilitarse al docente mediante acceso autorizado. El material agregado puede publicarse únicamente tras verificar la autorización correspondiente. No se publicarán datos hospitalarios nominales ni fuentes restringidas.
+La entrega reúne el informe académico R6, la presentación R8, la matriz R5, la curva de pérdida y los JSON agregados de auditoría/preflight R5. El código original de entrenamiento, los pesos, los bancos y las respuestas completas se conservan bajo custodia privada y deben facilitarse al docente mediante acceso autorizado. El material agregado puede publicarse únicamente tras verificar la autorización correspondiente. No se publicarán datos hospitalarios nominales ni fuentes restringidas.
 
 ### Conclusión del CP3
 
-Se conserva el checkpoint 108 como artefacto experimental. No se recomienda sustituir el modelo original por E03 para uso autónomo ni se declara aptitud clínica. El CP4 abordará RAG, contraste numérico contra fuentes, abstención y evaluación independiente con un banco reservado. No utilizar B02 simultáneamente para seleccionar y confirmar el desempeño. La sustentación y el Pull Request quedan pendientes de realización.
+Se conserva el checkpoint 108 como artefacto experimental. No se recomienda sustituir el modelo original por E03 para uso autónomo ni se declara aptitud clínica. El CP4 abordará RAG, contraste numérico contra fuentes, abstención y evaluación independiente con un banco reservado. No utilizar B02 simultáneamente para seleccionar y confirmar el desempeño. La sustentación y la revisión docente corresponden a esta entrega.
 
-**Fuentes:** informe académico SIAGE-IA CP3 R5; matriz CP3 R5; auditoría y preflight locales del 17/12/2026; reportes originales E01/E03 y entrenamiento R6; Dettmers et al. (2023), [QLoRA](https://arxiv.org/abs/2305.14314).
+**Fuentes:** informe académico SIAGE-IA CP3 R6; presentación CP3 R8; matriz CP3 R5; auditoría y preflight locales del 17/12/2026; reportes originales E01/E03 y entrenamiento R6; Dettmers et al. (2023), [QLoRA](https://arxiv.org/abs/2305.14314).
 
 Material técnico de consulta: [CP3/README.md](CP3/README.md).
+
+- [Informe académico y ejecutivo R6](CP3/documentos/CP3_SIAGE_IA_INFORME_VISUAL_R6.docx)
+- [Presentación visual R8](CP3/documentos/CP3_SIAGE_IA_PRESENTACION_VISUAL_R8.pptx)
+- [Matriz de evaluación R5](CP3/documentos/CP3_MATRIZ_R5.xlsx)
+- [Curva de pérdida del entrenamiento](CP3/evidencias/curva_perdida.png)
+- [Huellas SHA-256 de los entregables](CP3/documentos/SHA256SUMS.txt)
 
 ## 6. Aplicación con LLM: RAG y herramientas (CP4)
 
@@ -239,7 +245,7 @@ El informe científico y el proyecto Overleaf se incorporarán conforme al crono
 | CP1 | 04/12/2026 | Preparado para revisión |
 | CP2 | 11/12/2026 | En desarrollo |
 | Artículo base | 20/12/2026 | Pendiente |
-| CP3 | 25/12/2026 | Ajuste ejecutado; cierre R5; revision pendiente |
+| CP3 | 25/12/2026 | Cierre técnico y documental; revisión docente pendiente |
 | CP4 | 01/01/2027 | Pendiente |
 | Final | 09/01/2027 | Pendiente |
 

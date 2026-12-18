@@ -1,7 +1,7 @@
 # CP3 — Modelo ajustado | SIAGE-IA R5
 
 
-**Estado al 17/12/2026:** ajuste fino experimental ejecutado y verificación local completada. Versión documental R5; entrega técnica en rama separada; revisión y sustentación pendientes.
+**Estado al 17/12/2026:** entrenamiento QLoRA, evaluación comparativa y verificación local completados. Evidencia técnica R5, informe R6 y presentación R8. Entrega académica en esta rama; sustentación y revisión docente pendientes.
 
 ### Objetivo y metodología
 
@@ -54,13 +54,13 @@ El ajuste mejora la concisión y la latencia observada, pero aumenta las alertas
 
 ### Evidencias y disponibilidad
 
-El informe académico, la matriz de evaluación, la curva de pérdida y los JSON de auditoría/preflight están consolidados en la versión R5. El código original de entrenamiento, los pesos, los bancos y las respuestas completas se conservan bajo custodia privada y deben facilitarse al docente mediante acceso autorizado. El material agregado puede publicarse únicamente tras verificar la autorización correspondiente. No se publicarán datos hospitalarios nominales ni fuentes restringidas.
+La entrega reúne el informe académico R6, la presentación R8, la matriz R5, la curva de pérdida y los JSON agregados de auditoría/preflight R5. El código original de entrenamiento, los pesos, los bancos y las respuestas completas se conservan bajo custodia privada y deben facilitarse al docente mediante acceso autorizado. El material agregado puede publicarse únicamente tras verificar la autorización correspondiente. No se publicarán datos hospitalarios nominales ni fuentes restringidas.
 
 ### Conclusión del CP3
 
-Se conserva el checkpoint 108 como artefacto experimental. No se recomienda sustituir el modelo original por E03 para uso autónomo ni se declara aptitud clínica. El CP4 abordará RAG, contraste numérico contra fuentes, abstención y evaluación independiente con un banco reservado. No utilizar B02 simultáneamente para seleccionar y confirmar el desempeño. La sustentación y el Pull Request quedan pendientes de realización.
+Se conserva el checkpoint 108 como artefacto experimental. No se recomienda sustituir el modelo original por E03 para uso autónomo ni se declara aptitud clínica. El CP4 abordará RAG, contraste numérico contra fuentes, abstención y evaluación independiente con un banco reservado. No utilizar B02 simultáneamente para seleccionar y confirmar el desempeño. La sustentación y la revisión docente corresponden a esta entrega.
 
-**Fuentes:** informe académico SIAGE-IA CP3 R5; matriz CP3 R5; auditoría y preflight locales del 17/12/2026; reportes originales E01/E03 y entrenamiento R6; Dettmers et al. (2023), [QLoRA](https://arxiv.org/abs/2305.14314).
+**Fuentes:** informe académico SIAGE-IA CP3 R6; presentación CP3 R8; matriz CP3 R5; auditoría y preflight locales del 17/12/2026; reportes originales E01/E03 y entrenamiento R6; Dettmers et al. (2023), [QLoRA](https://arxiv.org/abs/2305.14314).
 
 
 
@@ -77,4 +77,12 @@ Desde la raíz del repositorio:
 python CP3/codigo/verificar_agregados.py
 ```
 
-El informe Word y la presentación PPT se incorporarán cuando finalice su revisión. No se incluyen datos nominales, pesos, bancos completos ni paquetes privados.
+### Entregables académicos
+
+- [Informe académico y ejecutivo R6](documentos/CP3_SIAGE_IA_INFORME_VISUAL_R6.docx)
+- [Presentación visual R8](documentos/CP3_SIAGE_IA_PRESENTACION_VISUAL_R8.pptx)
+- [Matriz de evaluación R5](documentos/CP3_MATRIZ_R5.xlsx)
+- [Curva de pérdida del entrenamiento](evidencias/curva_perdida.png)
+- [Huellas SHA-256 de los entregables](documentos/SHA256SUMS.txt)
+
+No se incluyen datos nominales, pesos, bancos completos ni paquetes privados.
