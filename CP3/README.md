@@ -54,7 +54,7 @@ El ajuste mejora la concisión y la latencia observada, pero aumenta las alertas
 
 ### Evidencias y disponibilidad
 
-La entrega reúne el informe académico R6, la presentación R8, la matriz R5, la curva de pérdida y los JSON agregados de auditoría/preflight R5. El código original de entrenamiento, los pesos, los bancos y las respuestas completas se conservan bajo custodia privada y deben facilitarse al docente mediante acceso autorizado. El material agregado puede publicarse únicamente tras verificar la autorización correspondiente. No se publicarán datos hospitalarios nominales ni fuentes restringidas.
+La entrega reúne el informe académico R6, la presentación R8, la matriz R5, la curva de pérdida y los JSON agregados de auditoría/preflight R5. Se incluye el runner original de entrenamiento, sin sus datos ni módulos auxiliares privados. El adaptador se aloja fuera de GitHub con acceso restringido. Los bancos y las respuestas completas se conservan bajo custodia privada. El material agregado puede publicarse únicamente tras verificar la autorización correspondiente. No se publicarán datos hospitalarios nominales ni fuentes restringidas.
 
 ### Conclusión del CP3
 
@@ -86,3 +86,13 @@ python CP3/codigo/verificar_agregados.py
 - [Huellas SHA-256 de los entregables](documentos/SHA256SUMS.txt)
 
 No se incluyen datos nominales, pesos, bancos completos ni paquetes privados.
+
+### Archivos requeridos por la plantilla CP3
+
+- [Código original del ajuste QLoRA](../src/cp3/train_r6.py) y [guía de ejecución](../src/cp3/README.md).
+- [Registro de experimentos e hiperparámetros](../docs/experiments.md#cp3--ajuste-fino-qlora-frente-a-la-línea-base).
+- [Diapositivas del artículo científico base](../docs/presentations/base-paper.pdf).
+- [Adaptador R6, checkpoint 108 (Google Drive, acceso restringido)](https://drive.google.com/file/d/1a0d-tYTjxBrzsnKhcpyjpyDpuOyy6jLS/view?usp=drivesdk).
+  SHA-256 del ZIP: `53d9f91cdddb76a6441dce9b05eadfea6e4e97404b40ea1a579ccdf5aec36b35`.
+
+El artefacto requiere autorización para su acceso y no se publica con acceso abierto.
