@@ -1,0 +1,7 @@
+id_artificial,clasificacion,veredicto_E01,veredicto_E03,tema,resumen_no_literal,causa_hipotetica
+B02-008,Corregido,Parcial,Correcta,Medianas,Reconoce que las medianas parciales no determinan la conjunta.,Mejor identificación de información insuficiente.
+B02-038,Corregido,Incorrecta,Correcta,Horizonte temporal,Distingue T0 menos 60 de una predicción actualizada T+60.,Mejor distinción conceptual de horizontes.
+B02-036,Corregido,Incorrecta,Correcta,Disponibilidad temporal,Reconoce falta de evidencia de disponibilidad en el instante de corte.,Mejor detección de datos insuficientes.
+B02-001,Persistente,Incorrecta,Incorrecta,Proporción,Ambos porcentajes son incorrectos.,Posible limitación de aritmética generativa.
+B02-041,Persistente,Parcial,Incorrecta,Selección de checkpoint,E03 incluye indebidamente el conjunto de prueba en la selección.,Posible confusión entre validación y prueba.
+B02-043,Persistente,Incorrecta,Incorrecta,Integridad,Ambos identifican erróneamente la verificación mediante hash.,Posible falta de anclaje en el procedimiento técnico.

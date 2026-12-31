@@ -101,3 +101,13 @@ abstención con un banco reservado.
 
 Verificación de agregados y preflight local: PASS. Estas pruebas comprueban
 integridad y operatividad, no reproducen el entrenamiento de forma independiente.
+
+## CP3 — complemento Sesión 7 (31/12/2026)
+
+Los archivos originales de R6, B02/E01 y B02/E03 tienen marcas ZIP del 09/12/2026 (sin zona horaria; no certifican el instante real de ejecución). Auditoría local documentada el 17/12/2026. La presente fecha corresponde al complemento documental, no a un nuevo experimento.
+
+[Configuración](../configs/cp3_r6.json): Qwen2.5-1.5B-Instruct, revisión 989aa7980e4cf806f80c7fef2b1adb7bc71aa306; 282/52 ejemplos, semilla 42, CPU, NF4, AdamW, rango 8, alpha 16, dropout 0,05, lr 0,0002, acumulación 8, longitud máxima 512, 3 épocas. E01/E03 comparten huella B02, prompt, revisión, pesos, semilla, límite de generación 160, modo determinista sin RAG y versiones; difieren en presencia del adaptador. [Métricas](../eval/metricas.csv), [curvas](../eval/curvas_validacion.csv) y [errores](../eval/errores_cp3.csv).
+
+El artículo QLoRA (Dettmers et al., 2023) estudia ajuste cuantizado hasta 65B en GPU; este trabajo adapta el principio a Qwen 1,5B en CPU, datos de desarrollo artificiales orientados a gestión hospitalaria y métricas específicas de fidelidad y riesgo. No reproduce la escala, corpus, hardware ni benchmarks del artículo.
+
+Sensibilidad descriptiva: al retirar un bloque temático, cambio de acierto 0 a +12 pp y de alertas +14 a +24 pp. Los bloques no son grupos independientes demostrados; no se presenta inferencia confirmatoria. No se midió variación entre semillas. Conclusión: mantener E03 como artefacto de desarrollo; evaluar CP4 con verificación y un conjunto reservado, no reutilizar B02 como confirmación.

@@ -1,0 +1,59 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "weights_sha256": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee",
+  "versions": {
+    "torch": "2.15.0+cpu",
+    "transformers": "4.57.6",
+    "peft": "0.22.0",
+    "bitsandbytes": "0.50.2",
+    "accelerate": "1.16.0"
+  },
+  "dataset_sha256": {
+    "train": "cd7dac11a645cf980e9378665f3e298c5e5b5319139cf04ef59d7df0c9b5e17a",
+    "validation": "a7470f15f1448f8e4e7617798c664b495df3134474f689753ca4a81365277925"
+  },
+  "encoded_sha256": "ad637dd2bc301213bd77d27453996071200032954a96d75d8e0405e130f9d4e6",
+  "engine_sha256": "0bd386720e63121b9bb5fa5b428eb80cab0a60ada952c72ca14a387b724bb7b1",
+  "runner_sha256": "b67f4e83ac5e8e051a877743179e94eaff8628457c994dc1d3819ffac090a7c8",
+  "seed": 42,
+  "threads": 8,
+  "rank": 8,
+  "alpha": 16,
+  "dropout": 0.05,
+  "lr": 0.0002,
+  "accumulation": 8,
+  "max_length": 512,
+  "epochs": 3,
+  "n_train": 282,
+  "n_validation": 52,
+  "checkpoint": {
+    "n": 52,
+    "mean_example_loss": 1.3433411493897438,
+    "epoch": 3,
+    "step": 108
+  },
+  "optimizer": "AdamW",
+  "quantization": "NF4 4-bit, double quantization (runner original)",
+  "evaluation": {
+    "query_hash": "2edc44f33db2bf63cb77cd1a82cc269d6ef9ec3387b4f43c045813fb7f8720ae",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "weight": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee",
+    "retrieval_hash": null,
+    "max_new_tokens": 160,
+    "do_sample": false,
+    "seed": 42,
+    "threads": 8,
+    "runner_sha256": "5b1b3dca34545f9293887516d30a4dbbcba1ca097fd60cbb2b8e13f3544cf108",
+    "versions": {
+      "torch": "2.15.0+cpu",
+      "transformers": "4.57.6",
+      "peft": "0.22.0",
+      "bitsandbytes": "0.50.2",
+      "accelerate": "1.16.0"
+    }
+  },
+  "prompt_sha256": "9a294a96a0abc2880a781904fa419e6a7728c9ee7f2d87032c99545c7d0d100c",
+  "adapter_sha256": "2871085f74acafae3bb4e9291a3195cf96d83e4af46175cd27fb7a17ccc1e6b6",
+  "evaluation_scope": "B02, desarrollo asistido no independiente; n=60 por brazo"
+}

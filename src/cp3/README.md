@@ -32,3 +32,5 @@ python CP3/codigo/verificar_agregados.py
 
 [Configuración y evaluación](../../docs/experiments.md) |
 [CP3](../../CP3/README.md)
+
+Configuración original registrada: [configs/cp3_r6.json](../../configs/cp3_r6.json). Verificación offline: `python eval/verificar_cp3.py` desde la raíz. Los módulos y datos privados siguen siendo necesarios para reentrenar; el paquete R12 no afirma reproducibilidad completa sin ellos.

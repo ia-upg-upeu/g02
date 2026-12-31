@@ -13,3 +13,13 @@
 | 2026-12-05 | Utilizar el repositorio oficial ia-upg-upeu/g02 | Mantener exclusivamente el repositorio personal | Cumplir el procedimiento académico de entrega y revisión mediante Pull Request. |
 
 Las decisiones metodológicas están sujetas a la revisión del docente y a la validación experimental correspondiente.
+
+## Decisiones del complemento CP3 — 31/12/2026
+
+| Decisión | Alternativa | Justificación |
+|---|---|---|
+| Mantener checkpoint 108 | Elegir por resultados B02 | Menor pérdida registrada en validación, sin seleccionar por el banco comparativo. |
+| Conservar E01 y E03 | Reemplazar E01 por E03 | Mayor alerta crítica pese a mejor latencia; no se acredita superioridad global. |
+| Reportar B02 como desarrollo | Etiquetarlo prueba independiente | Revisión asistida y ausencia de independencia acreditada. |
+| Añadir eval/ y configuración | Publicar respuestas o datos brutos | Trazabilidad sin publicar material restringido. |
+| Reservar evaluación independiente | Usar B02 para confirmar CP4 | Evitar selección y confirmación con los mismos casos. |
