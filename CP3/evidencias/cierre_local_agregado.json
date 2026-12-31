@@ -1,0 +1,16 @@
+{
+  "version": "R5",
+  "fecha": "2026-12-17",
+  "entrenamiento": 282,
+  "validacion": 52,
+  "ids_compartidos": 0,
+  "coincidencias_literales_b02": 0,
+  "hashes_particiones_runner_engine": "coincidentes",
+  "versiones_librerias_coincidentes": 5,
+  "recarga_inferencia_minima": "PASS",
+  "limitaciones": [
+    "B02 no independiente; revisión asistida.",
+    "El cotejo literal no acredita independencia semántica.",
+    "No se repitió el entrenamiento ni se acreditó validación clínica."
+  ]
+}
