@@ -103,6 +103,8 @@ La comparación permitirá determinar posteriormente el aporte de cada component
 
 Los resultados del CP2 se incorporarán mediante su correspondiente Pull Request.
 
+La comparación E01/E03 de CP3 (60 consultas B02 por brazo) se registra en la sección 5: exactitud estricta 26,67 % frente a 31,67 %; alertas críticas 25 % frente a 45 %; latencia media 95,69 s frente a 20,89 s. Se trata de una evaluación de desarrollo asistida, no prueba independiente. [Tabla completa](eval/metricas.csv).
+
 ## 5. Mejora sobre la línea base (CP3)
 
 **Estado al 17/12/2026:** entrenamiento QLoRA, evaluación comparativa y verificación local completados. Evidencia técnica R5, informe R6 y presentación R8. Entrega académica en esta rama; sustentación y revisión docente pendientes.
@@ -183,6 +185,18 @@ Material técnico de consulta: [CP3/README.md](CP3/README.md).
   SHA-256 del ZIP: `53d9f91cdddb76a6441dce9b05eadfea6e4e97404b40ea1a579ccdf5aec36b35`.
 
 El artefacto requiere autorización para su acceso y no se publica con acceso abierto.
+
+
+### Fortalecimiento CP3 — 31/12/2026
+
+- [Trazabilidad de requisitos Sesión 7](docs/CP3_CIERRE_SESION_7.md).
+- [Evaluación: curva, métricas y seis ejemplos de error](eval/README.md).
+- [Configuración reproducible registrada](configs/cp3_r6.json).
+- [Sustentación breve: seis diapositivas](docs/presentations/CP3_SIAGE_IA_SUSTENTACION_BREVE_R12.pptx) y [guion de 5 minutos](docs/CP3_GUION_5_MIN.md).
+- [Presentación ejecutiva azul R11](CP3/documentos/CP3_SIAGE_IA_PRESENTACION_AZUL_R11.pptx).
+- Verificación adicional: `python eval/verificar_cp3.py` desde la raíz.
+
+Se conserva el informe R6 y la evidencia R5/R8. B02 es desarrollo asistido, no test independiente de una sola ejecución. La prueba confirmatoria y la confirmación del acceso docente al adaptador siguen pendientes. No se prometen mejoras globales ni aptitud clínica.
 
 ## 6. Aplicación con LLM: RAG y herramientas (CP4)
 
