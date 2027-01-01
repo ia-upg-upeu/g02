@@ -23,3 +23,17 @@ Las decisiones metodológicas están sujetas a la revisión del docente y a la v
 | Reportar B02 como desarrollo | Etiquetarlo prueba independiente | Revisión asistida y ausencia de independencia acreditada. |
 | Añadir eval/ y configuración | Publicar respuestas o datos brutos | Trazabilidad sin publicar material restringido. |
 | Reservar evaluación independiente | Usar B02 para confirmar CP4 | Evitar selección y confirmación con los mismos casos. |
+
+## CP4 R5
+Se incorpora FAISS real, k=3, umbral 0.45; se compara con TF-IDF. Se mantiene QLoRA con verificación de citas y respaldo determinista, sin nueva precisión predictiva ni uso asistencial.
+
+## CP4 R6 — decisiones del 01/01/2027
+
+| Fecha | Tema | Alternativas | Decisión y motivo |
+|---|---|---|---|
+| 01/01/2027 | Recuperación | TF-IDF, FAISS, fusión | RRF conserva ambos criterios; k=3, umbral semántico 0.45, empate léxico; bancos B04/B05 de desarrollo. |
+| 01/01/2027 | Uso del adaptador CP3 | LLM en toda respuesta / solo ambigüedad | QLoRA selecciona citas en ambigüedad, JSON verificado; cálculos y modelos no dependen del texto generativo. |
+| 01/01/2027 | Predicción | CP2 original, medianas, RF, XGB, CatBoost, LightGBM | CP2 referencia; LightGBM L1 candidato con contexto. No promoción por sesgo/P90. |
+| 01/01/2027 | Datos | Cohorte amplia / triaje–alta en tópico | Cohorte estricta, sin hospitalización, interconsulta, trauma shock ni observación; cortes temporales y exclusión de fuga. |
+| 01/01/2027 | Publicación | Incluir artefactos y datos / separar | Código y métricas globales en Git; modelos, catálogo y detalle operativo bajo custodia privada. |
+| 01/01/2027 | Seguridad | Red / loopback | Loopback, guardas locales, pruebas; autorización institucional y validación prospectiva pendientes. |

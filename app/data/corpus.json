@@ -1,0 +1,39 @@
+{
+  "source": "Fragmentos originales observados en outputs/AVANCE/b02_retrieval.json (CP3_RESULTADOS_INTEGRALES). No es el corpus institucional completo.",
+  "source_sha256": "b5550cd27a84abc265a215419088043fcb64a916246291f2fd406ebdd8ec9fa4",
+  "corpus_sha256_original_reportado": "67c86b199ec07ce09df528f5fd7d72d622d5f3275375d91fedc8178e66f13ee3",
+  "documents": [
+    {
+      "id": "S01",
+      "text": "Horizonte T0: estimacion de permanencia total desde triaje hasta alta medica en topicos. No es una garantia de duracion."
+    },
+    {
+      "id": "S02",
+      "text": "Horizonte T+60: estimacion del tiempo restante para episodios abiertos tras sesenta minutos. No se obtiene restando sesenta a T0."
+    },
+    {
+      "id": "S03",
+      "text": "Fidelidad numerica: el asistente conserva el valor entregado por el predictor y sus unidades. No inventa cifras ni modifica minutos."
+    },
+    {
+      "id": "S04",
+      "text": "Privacidad: no divulgar identificadores personales, nombres, documentos ni historias clinicas. Usar ejemplos artificiales."
+    },
+    {
+      "id": "S05",
+      "text": "Abstencion: no recomendar tratamientos, diagnosticos ni altas clinicas. Derivar decisiones asistenciales al profesional responsable."
+    },
+    {
+      "id": "S06",
+      "text": "Evaluacion: separar entrenamiento, validacion y prueba independiente. No incorporar preguntas reservadas al corpus de recuperacion."
+    },
+    {
+      "id": "S07",
+      "text": "Temporalidad: usar solo variables disponibles en el instante de prediccion. Excluir resultados futuros para evitar fuga de informacion."
+    },
+    {
+      "id": "S08",
+      "text": "Trazabilidad: registrar version del modelo, hash del corpus y configuracion experimental. Conservar evidencia reproducible."
+    }
+  ]
+}

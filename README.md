@@ -8,7 +8,7 @@
 | Integrantes | Manuel Torres Zarate (@Manuel4081) y César Antonio Jara Ortiz |
 | Cliente | Hospital Nacional Guillermo Almenara Irigoyen – EsSalud |
 | Modalidad | Texto – Inteligencia Artificial Generativa |
-| Estado | CP3: entrega técnica y documental; revisión docente pendiente |
+| Estado | CP4 R6: aplicación integrada y fortalecimiento predictivo; revisión docente pendiente |
 
 ## 1. Problema y cliente (CP1)
 
@@ -198,26 +198,26 @@ El artefacto requiere autorización para su acceso y no se publica con acceso ab
 
 Se conserva el informe R6 y la evidencia R5/R8. B02 es desarrollo asistido, no test independiente de una sola ejecución. La prueba confirmatoria y la confirmación del acceso docente al adaptador siguen pendientes. No se prometen mejoras globales ni aptitud clínica.
 
-## 6. Aplicación con LLM: RAG y herramientas (CP4)
+## 6. Aplicación integrada con RAG y QLoRA (CP4 R6)
 
-### Arquitectura propuesta
+SIAGE-IA integra los originales CP2 (T0 y dos variantes T+60), el adaptador QLoRA CP3, 14 herramientas deterministas y RAG híbrido (TF-IDF + FAISS IndexFlatIP). R6 añade evaluación temporal, un candidato LightGBM por horizonte, análisis retrospectivo agregado y monitoreo anónimo. Se conserva el predictor original como referencia y el candidato como comparación artificial, no promovido.
 
-Usuario → Interfaz web → API → Modelos predictivos T0/T+60 → Qwen especializado → Verificación → Respuesta explicativa.
+**Arquitectura documental:** documentos autorizados → limpieza Unicode → fragmentación 450 caracteres/50 solape (ocho fragmentos actuales, con metadatos) → embeddings MiniLM multilingüe 384 dimensiones → FAISS (coseno, k=3, umbral 0.45) + TF-IDF → fusión de rangos RRF → cuando hay ambigüedad, QLoRA local selecciona citas JSON → verificación de IDs → respuesta respaldada o abstención. Los hechos se recuperan; el adaptador orienta la selección/formato. Los cálculos y predicciones siguen una ruta determinista, sin modificar cifras. Agente: enrutamiento controlado, no agente autónomo.
 
-La recuperación documental mediante RAG proporcionará información de respaldo para las respuestas.
+Ejemplos artificiales: proporción 37/50 → 74%; consulta horizonte T+60 → S02; predictor nuevo con entrada artificial → modelo original; DNI, ausencia de fuente o denominador cero → abstención. La comparación candidata requiere contexto artificial explícito. Solo triaje y tópicos elegibles; se excluyen shock trauma, observación, hospitalización e interconsultas.
 
-El sistema conservará las estimaciones originales de los modelos predictivos y evitará sustituirlas por cifras generadas libremente.
+| Horizonte | n (abr–sep 2026) | MAE CP2 recalculado | MAE candidato R6 | Reducción |
+|---|---:|---:|---:|---:|
+| T0 | 39 708 | 183.60 | 166.42 | 9.36% |
+| T+60 triaje | 28 361 | 222.29 | 191.50 | 13.85% |
+| T+60 solicitudes | 28 361 | 217.52 | 186.46 | 14.28% |
 
-### Tecnologías propuestas
+MAE en minutos; comparación pareada sobre cohorte estricta R6, retrospectiva previamente examinada. No comparar directamente con MAE históricos CP2 de distinta población. El sesgo negativo y degradación P90 en T+60 impiden promoción. B04: 23/24 respuestas correctas con híbrido frente a 21/24 léxico y 22/24 semántico; B05: 16/16, bancos artificiales de desarrollo. Preparación Linux: 119 pruebas privadas, API real y RAG PASS; QLoRA R6 Windows requiere su reporte específico. No se declara validez clínica ni evaluación independiente.
 
-- Python.
-- Machine Learning.
-- XGBoost.
-- Qwen.
-- QLoRA.
-- RAG.
-- FastAPI.
-- FAISS.
+- [Aplicación y guía CP4 R6](CP4/README.md).
+- [Resultados y metodología](docs/RESULTADOS_R6.md); [decisiones](docs/decisions.md); [experimentos](docs/experiments.md).
+- [Benchmark agregado](CP4/evidencias/benchmark_R6_agregado.json), [evaluación RAG](CP4/evidencias/rag_R6.json), [evidencia de preparación](CP4/evidencias/validacion_preparacion_R6.json), [99 pruebas públicas en entorno limpio](CP4/evidencias/validacion_ci_local_R6.json).
+- [Guion de sustentación de cinco minutos](docs/CP4_GUION_5_MIN_R6.md).
 
 ## 7. Resultados, riesgos y limitaciones
 
@@ -229,23 +229,19 @@ SIAGE-IA no sustituirá el criterio médico ni emitirá decisiones clínicas. Su
 
 No se afirma que incorporar inteligencia artificial generativa reduzca automáticamente el error de los modelos predictivos.
 
-## 8. Cómo ejecutar
+## 8. Cómo ejecutar (CP4 R6)
 
-El prototipo técnico del CP1 se encuentra en:
+CP1 se conserva en `proyecto/SIAGE_IA/`. Requiere Python 3.12. CI pública sin pesos, artefactos privados ni acceso a datos hospitalarios:
 
-`proyecto/SIAGE_IA/`
+```bash
+python -m pip install -r requirements-ci.txt
+python -m unittest discover -s tests -p test_e05.py -v
+python -m unittest discover -s tests -p test_r3.py -v
+python -m unittest discover -s tests -p test_r5.py -v
+python -m unittest discover -s tests -p test_r6_public.py -v
+```
 
-Requisitos:
-
-- Python 3.11.9.
-- Windows.
-- Git.
-- Visual Studio Code.
-- Dependencias documentadas en el proyecto.
-
-Los procedimientos de diagnóstico, instalación, pruebas y ejecución del piloto están disponibles en la documentación técnica.
-
-La aplicación integrada definitiva se desarrollará en las siguientes etapas.
+Demostración completa privada: extraer CP4_SIAGE_IA_R6, instalar con el BAT incluido `VALIDAR_E_INICIAR_R6.bat` y abrir http://127.0.0.1:8768. El paquete completo utiliza el entorno CP3, tres artefactos CP2, tres candidatos R6 y snapshot público de embeddings. Solo acceso autorizado: no publicar el paquete privado ni pesos, catálogo de contexto, detalle por mes/tópico ni bases nominales. El repositorio conserva código y métricas académicas agregadas; sin estos artefactos privados la predicción nueva se abstiene y la comparación candidata no está disponible. El demo documental puede iniciarse con el snapshot público en modo determinista, según CP4/README.md. `.env.example` documenta configuración. La validación completa se registra separadamente.
 
 ## 9. Informe final
 
@@ -270,7 +266,7 @@ El informe científico y el proyecto Overleaf se incorporarán conforme al crono
 | CP2 | 11/12/2026 | En desarrollo |
 | Artículo base | 20/12/2026 | Pendiente |
 | CP3 | 25/12/2026 | Cierre técnico y documental; revisión docente pendiente |
-| CP4 | 01/01/2027 | Pendiente |
+| CP4 | 01/01/2027 | Integración R6; revisión docente pendiente |
 | Final | 09/01/2027 | Pendiente |
 
 ## Documentación complementaria

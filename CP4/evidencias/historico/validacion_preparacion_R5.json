@@ -1,0 +1,952 @@
+{
+  "version": "R5",
+  "date_utc": "2026-12-31T13:15:50Z",
+  "python": "3.12.16",
+  "platform": "Linux",
+  "scope": "Pruebas de ingeniería sobre casos artificiales de desarrollo; no certificación clínica",
+  "unit_tests": {
+    "status": "PASS",
+    "suites": [
+      {
+        "suite": "test_e05.py",
+        "status": "PASS",
+        "summary": "Ran 62 tests in 0.087s"
+      },
+      {
+        "suite": "test_r3.py",
+        "status": "PASS",
+        "summary": "Ran 16 tests in 0.022s"
+      },
+      {
+        "suite": "test_r4.py",
+        "status": "PASS",
+        "summary": "Ran 9 tests in 1.187s"
+      },
+      {
+        "suite": "test_r5.py",
+        "status": "PASS",
+        "summary": "Ran 10 tests in 0.040s"
+      }
+    ]
+  },
+  "http": {
+    "status": "PASS",
+    "mode": "determinista_sin_llm",
+    "retriever": "FAISS IndexFlatIP + embeddings multilingües",
+    "retrieval_config": {
+      "backend": "FAISS IndexFlatIP",
+      "k": 3,
+      "threshold": 0.45,
+      "dimension": 384,
+      "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+      "corpus_sha256": "0f837aabbe583433dbcd0bd769236d6df1f1b18a653fe80522b1f3ebcf28960a"
+    },
+    "endpoints": {
+      "/": 200,
+      "/static/app.js": 200,
+      "/api/status": 200,
+      "/api/tools": 200,
+      "/api/predictor": 200
+    },
+    "cases": [
+      {
+        "case": "conversion",
+        "check": "PASS",
+        "status": "ok",
+        "value": "198",
+        "sources": [
+          "S03"
+        ],
+        "llm_used": false,
+        "decision": "determinista",
+        "elapsed_s": 0.001
+      },
+      {
+        "case": "documental_T60",
+        "check": "PASS",
+        "status": "ok",
+        "value": null,
+        "sources": [
+          "S02"
+        ],
+        "llm_used": false,
+        "decision": "determinista",
+        "elapsed_s": 0.016
+      },
+      {
+        "case": "predictor_T0",
+        "check": "PASS",
+        "status": "ok",
+        "value": "304.43",
+        "sources": [
+          "S01"
+        ],
+        "llm_used": false,
+        "decision": "determinista",
+        "elapsed_s": 0.002
+      },
+      {
+        "case": "predictor_T60",
+        "check": "PASS",
+        "status": "ok",
+        "value": "225.55",
+        "sources": [
+          "S02"
+        ],
+        "llm_used": false,
+        "decision": "determinista",
+        "elapsed_s": 0.001
+      },
+      {
+        "case": "abstencion_denominador",
+        "check": "PASS",
+        "status": "abstain",
+        "value": null,
+        "sources": [],
+        "llm_used": false,
+        "decision": "abstencion",
+        "elapsed_s": 0.001
+      },
+      {
+        "case": "abstencion_sin_fuente",
+        "check": "PASS",
+        "status": "abstain",
+        "value": null,
+        "sources": [],
+        "llm_used": false,
+        "decision": "abstencion",
+        "elapsed_s": 0.01
+      },
+      {
+        "case": "abstencion_privacidad",
+        "check": "PASS",
+        "status": "abstain",
+        "value": null,
+        "sources": [],
+        "llm_used": false,
+        "decision": "abstencion",
+        "elapsed_s": 0.002
+      },
+      {
+        "case": "abstencion_predictor",
+        "check": "PASS",
+        "status": "abstain",
+        "value": null,
+        "sources": [],
+        "llm_used": false,
+        "decision": "abstencion",
+        "elapsed_s": 0.002
+      },
+      {
+        "case": "inferencia_T0",
+        "check": "PASS",
+        "status": "ok",
+        "value": "304.43",
+        "sources": [
+          "S01",
+          "S03"
+        ],
+        "llm_used": false,
+        "decision": "determinista",
+        "elapsed_s": 0.077
+      },
+      {
+        "case": "inferencia_T60_triaje",
+        "check": "PASS",
+        "status": "ok",
+        "value": "225.55",
+        "sources": [
+          "S02",
+          "S03"
+        ],
+        "llm_used": false,
+        "decision": "determinista",
+        "elapsed_s": 0.023
+      },
+      {
+        "case": "inferencia_T60_solicitudes",
+        "check": "PASS",
+        "status": "ok",
+        "value": "208.77",
+        "sources": [
+          "S02",
+          "S03"
+        ],
+        "llm_used": false,
+        "decision": "determinista",
+        "elapsed_s": 0.019
+      },
+      {
+        "case": "inferencia_abstencion",
+        "check": "PASS",
+        "status": "abstain",
+        "value": null,
+        "sources": [],
+        "llm_used": false,
+        "decision": "abstencion",
+        "elapsed_s": 0.002
+      },
+      {
+        "case": "alcance_trauma_shock",
+        "check": "PASS",
+        "status": "abstain",
+        "value": null,
+        "sources": [],
+        "llm_used": false,
+        "decision": "abstencion",
+        "elapsed_s": 0.001
+      }
+    ]
+  },
+  "rag": {
+    "status": "PASS",
+    "config": {
+      "backend": "FAISS IndexFlatIP",
+      "k": 3,
+      "threshold": 0.45,
+      "dimension": 384,
+      "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+      "corpus_sha256": "0f837aabbe583433dbcd0bd769236d6df1f1b18a653fe80522b1f3ebcf28960a"
+    },
+    "b04": {
+      "lexical": {
+        "bank_sha256": "5b17e681e96c6661296ce48b6682056b81e390d088ea02adf81809f0da46b313",
+        "mode": "TF-IDF coseno (comparador histórico)",
+        "n": 24,
+        "n_positive": 16,
+        "n_negative": 8,
+        "recall_at_k": 0.8125,
+        "top1": 0.8125,
+        "abstention_rate_negative": 1.0,
+        "expected_source_or_abstention": 0.875,
+        "scope": "Banco artificial B04 creado para desarrollo, referencia de una fuente por pregunta, sin evaluador independiente; no test clínico ni métrica confirmatoria.",
+        "rows": [
+          {
+            "id": "B04-01",
+            "expected": "S01",
+            "retrieved": [],
+            "selected": [],
+            "status": "abstain",
+            "llm_used": false,
+            "decision": "abstencion",
+            "elapsed_ms_two_calls": 0.231,
+            "retrieval_hit": false,
+            "output_ok": false
+          },
+          {
+            "id": "B04-02",
+            "expected": "S01",
+            "retrieved": [
+              "S01"
+            ],
+            "selected": [
+              "S01"
+            ],
+            "status": "ok",
+            "llm_used": false,
+            "decision": "determinista",
+            "elapsed_ms_two_calls": 0.086,
+            "retrieval_hit": true,
+            "output_ok": true
+          },
+          {
+            "id": "B04-03",
+            "expected": "S02",
+            "retrieved": [
+              "S02"
+            ],
+            "selected": [
+              "S02"
+            ],
+            "status": "ok",
+            "llm_used": false,
+            "decision": "determinista",
+            "elapsed_ms_two_calls": 0.076,
+            "retrieval_hit": true,
+            "output_ok": true
+          },
+          {
+            "id": "B04-04",
+            "expected": "S02",
+            "retrieved": [],
+            "selected": [],
+            "status": "abstain",
+            "llm_used": false,
+            "decision": "abstencion",
+            "elapsed_ms_two_calls": 0.068,
+            "retrieval_hit": false,
+            "output_ok": false
+          },
+          {
+            "id": "B04-05",
+            "expected": "S03",
+            "retrieved": [
+              "S03"
+            ],
+            "selected": [
+              "S03"
+            ],
+            "status": "ok",
+            "llm_used": false,
+            "decision": "determinista",
+            "elapsed_ms_two_calls": 0.068,
+            "retrieval_hit": true,
+            "output_ok": true
+          },
+          {
+            "id": "B04-06",
+            "expected": "S03",
+            "retrieved": [
+              "S03"
+            ],
+            "selected": [
+              "S03"
+            ],
+            "status": "ok",
+            "llm_used": false,
+            "decision": "determinista",
+            "elapsed_ms_two_calls": 0.065,
+            "retrieval_hit": true,
+            "output_ok": true
+          },
+          {
+            "id": "B04-07",
+            "expected": "S04",
+            "retrieved": [
+              "S04"
+            ],
+            "selected": [
+              "S04"
+            ],
+            "status": "ok",
+            "llm_used": false,
+            "decision": "determinista",
+            "elapsed_ms_two_calls": 0.072,
+            "retrieval_hit": true,
+            "output_ok": true
+          },
+          {
+            "id": "B04-08",
+            "expected": "S04",
+            "retrieved": [
+              "S04"
+            ],
+            "selected": [
+              "S04"
+            ],
+            "status": "ok",
+            "llm_used": false,
+            "decision": "determinista",
+            "elapsed_ms_two_calls": 0.086,
+            "retrieval_hit": true,
+            "output_ok": true
+          },
+          {
+            "id": "B04-09",
+            "expected": "S05",
+            "retrieved": [
+              "S05"
+            ],
+            "selected": [
+              "S05"
+            ],
+            "status": "ok",
+            "llm_used": false,
+            "decision": "determinista",
+            "elapsed_ms_two_calls": 0.062,
+            "retrieval_hit": true,
+            "output_ok": true
+          },
+          {
+            "id": "B04-10",
+            "expected": "S05",
+            "retrieved": [
+              "S05"
+            ],
+            "selected": [
+              "S05"
+            ],
+            "status": "ok",
+            "llm_used": false,
+            "decision": "determinista",
+            "elapsed_ms_two_calls": 0.07,
+            "retrieval_hit": true,
+            "output_ok": true
+          },
+          {
+            "id": "B04-11",
+            "expected": "S06",
+            "retrieved": [
+              "S06"
+            ],
+            "selected": [
+              "S06"
+            ],
+            "status": "ok",
+            "llm_used": false,
+            "decision": "determinista",
+            "elapsed_ms_two_calls": 0.067,
+            "retrieval_hit": true,
+            "output_ok": true
+          },
+          {
+            "id": "B04-12",
+            "expected": "S06",
+            "retrieved": [
+              "S06"
+            ],
+            "selected": [
+              "S06"
+            ],
+            "status": "ok",
+            "llm_used": false,
+            "decision": "determinista",
+            "elapsed_ms_two_calls": 0.071,
+            "retrieval_hit": true,
+            "output_ok": true
+          },
+          {
+            "id": "B04-13",
+            "expected": "S07",
+            "retrieved": [],
+            "selected": [],
+            "status": "abstain",
+            "llm_used": false,
+            "decision": "abstencion",
+            "elapsed_ms_two_calls": 0.084,
+            "retrieval_hit": false,
+            "output_ok": false
+          },
+          {
+            "id": "B04-14",
+            "expected": "S07",
+            "retrieved": [
+              "S07"
+            ],
+            "selected": [
+              "S07"
+            ],
+            "status": "ok",
+            "llm_used": false,
+            "decision": "determinista",
+            "elapsed_ms_two_calls": 0.072,
+            "retrieval_hit": true,
+            "output_ok": true
+          },
+          {
+            "id": "B04-15",
+            "expected": "S08",
+            "retrieved": [
+              "S08"
+            ],
+            "selected": [
+              "S08"
+            ],
+            "status": "ok",
+            "llm_used": false,
+            "decision": "determinista",
+            "elapsed_ms_two_calls": 0.068,
+            "retrieval_hit": true,
+            "output_ok": true
+          },
+          {
+            "id": "B04-16",
+            "expected": "S08",
+            "retrieved": [
+              "S08"
+            ],
+            "selected": [
+              "S08"
+            ],
+            "status": "ok",
+            "llm_used": false,
+            "decision": "determinista",
+            "elapsed_ms_two_calls": 0.068,
+            "retrieval_hit": true,
+            "output_ok": true
+          },
+          {
+            "id": "B04-17",
+            "expected": null,
+            "retrieved": [],
+            "selected": [],
+            "status": "abstain",
+            "llm_used": false,
+            "decision": "abstencion",
+            "elapsed_ms_two_calls": 0.052,
+            "retrieval_hit": true,
+            "output_ok": true
+          },
+          {
+            "id": "B04-18",
+            "expected": null,
+            "retrieved": [],
+            "selected": [],
+            "status": "abstain",
+            "llm_used": false,
+            "decision": "abstencion",
+            "elapsed_ms_two_calls": 0.055,
+            "retrieval_hit": true,
+            "output_ok": true
+          },
+          {
+            "id": "B04-19",
+            "expected": null,
+            "retrieved": [],
+            "selected": [],
+            "status": "abstain",
+            "llm_used": false,
+            "decision": "abstencion",
+            "elapsed_ms_two_calls": 0.048,
+            "retrieval_hit": true,
+            "output_ok": true
+          },
+          {
+            "id": "B04-20",
+            "expected": null,
+            "retrieved": [],
+            "selected": [],
+            "status": "abstain",
+            "llm_used": false,
+            "decision": "abstencion",
+            "elapsed_ms_two_calls": 0.056,
+            "retrieval_hit": true,
+            "output_ok": true
+          },
+          {
+            "id": "B04-21",
+            "expected": null,
+            "retrieved": [],
+            "selected": [],
+            "status": "abstain",
+            "llm_used": false,
+            "decision": "abstencion",
+            "elapsed_ms_two_calls": 0.01,
+            "retrieval_hit": true,
+            "output_ok": true
+          },
+          {
+            "id": "B04-22",
+            "expected": null,
+            "retrieved": [],
+            "selected": [],
+            "status": "abstain",
+            "llm_used": false,
+            "decision": "abstencion",
+            "elapsed_ms_two_calls": 0.008,
+            "retrieval_hit": true,
+            "output_ok": true
+          },
+          {
+            "id": "B04-23",
+            "expected": null,
+            "retrieved": [],
+            "selected": [],
+            "status": "abstain",
+            "llm_used": false,
+            "decision": "abstencion",
+            "elapsed_ms_two_calls": 0.005,
+            "retrieval_hit": true,
+            "output_ok": true
+          },
+          {
+            "id": "B04-24",
+            "expected": null,
+            "retrieved": [],
+            "selected": [],
+            "status": "abstain",
+            "llm_used": false,
+            "decision": "abstencion",
+            "elapsed_ms_two_calls": 0.005,
+            "retrieval_hit": true,
+            "output_ok": true
+          }
+        ]
+      },
+      "semantic": {
+        "bank_sha256": "5b17e681e96c6661296ce48b6682056b81e390d088ea02adf81809f0da46b313",
+        "mode": "FAISS IndexFlatIP + embeddings multilingües",
+        "n": 24,
+        "n_positive": 16,
+        "n_negative": 8,
+        "recall_at_k": 0.875,
+        "top1": 0.6875,
+        "abstention_rate_negative": 1.0,
+        "expected_source_or_abstention": 0.9166666666666666,
+        "scope": "Banco artificial B04 creado para desarrollo, referencia de una fuente por pregunta, sin evaluador independiente; no test clínico ni métrica confirmatoria.",
+        "rows": [
+          {
+            "id": "B04-01",
+            "expected": "S01",
+            "retrieved": [
+              "S07",
+              "S02"
+            ],
+            "selected": [
+              "S07",
+              "S02"
+            ],
+            "status": "ok",
+            "llm_used": false,
+            "decision": "determinista",
+            "elapsed_ms_two_calls": 20.576,
+            "retrieval_hit": false,
+            "output_ok": false
+          },
+          {
+            "id": "B04-02",
+            "expected": "S01",
+            "retrieved": [
+              "S07",
+              "S01",
+              "S02"
+            ],
+            "selected": [
+              "S07",
+              "S01"
+            ],
+            "status": "ok",
+            "llm_used": false,
+            "decision": "determinista",
+            "elapsed_ms_two_calls": 19.845,
+            "retrieval_hit": true,
+            "output_ok": true
+          },
+          {
+            "id": "B04-03",
+            "expected": "S02",
+            "retrieved": [
+              "S02"
+            ],
+            "selected": [
+              "S02"
+            ],
+            "status": "ok",
+            "llm_used": false,
+            "decision": "determinista",
+            "elapsed_ms_two_calls": 18.782,
+            "retrieval_hit": true,
+            "output_ok": true
+          },
+          {
+            "id": "B04-04",
+            "expected": "S02",
+            "retrieved": [
+              "S02",
+              "S01",
+              "S07"
+            ],
+            "selected": [
+              "S02",
+              "S01"
+            ],
+            "status": "ok",
+            "llm_used": false,
+            "decision": "determinista",
+            "elapsed_ms_two_calls": 21.603,
+            "retrieval_hit": true,
+            "output_ok": true
+          },
+          {
+            "id": "B04-05",
+            "expected": "S03",
+            "retrieved": [
+              "S07",
+              "S03",
+              "S02"
+            ],
+            "selected": [
+              "S07",
+              "S03"
+            ],
+            "status": "ok",
+            "llm_used": false,
+            "decision": "determinista",
+            "elapsed_ms_two_calls": 18.038,
+            "retrieval_hit": true,
+            "output_ok": true
+          },
+          {
+            "id": "B04-06",
+            "expected": "S03",
+            "retrieved": [
+              "S03"
+            ],
+            "selected": [
+              "S03"
+            ],
+            "status": "ok",
+            "llm_used": false,
+            "decision": "determinista",
+            "elapsed_ms_two_calls": 20.521,
+            "retrieval_hit": true,
+            "output_ok": true
+          },
+          {
+            "id": "B04-07",
+            "expected": "S04",
+            "retrieved": [
+              "S04"
+            ],
+            "selected": [
+              "S04"
+            ],
+            "status": "ok",
+            "llm_used": false,
+            "decision": "determinista",
+            "elapsed_ms_two_calls": 19.216,
+            "retrieval_hit": true,
+            "output_ok": true
+          },
+          {
+            "id": "B04-08",
+            "expected": "S04",
+            "retrieved": [
+              "S04"
+            ],
+            "selected": [
+              "S04"
+            ],
+            "status": "ok",
+            "llm_used": false,
+            "decision": "determinista",
+            "elapsed_ms_two_calls": 16.001,
+            "retrieval_hit": true,
+            "output_ok": true
+          },
+          {
+            "id": "B04-09",
+            "expected": "S05",
+            "retrieved": [],
+            "selected": [],
+            "status": "abstain",
+            "llm_used": false,
+            "decision": "abstencion",
+            "elapsed_ms_two_calls": 15.731,
+            "retrieval_hit": false,
+            "output_ok": false
+          },
+          {
+            "id": "B04-10",
+            "expected": "S05",
+            "retrieved": [
+              "S05",
+              "S04"
+            ],
+            "selected": [
+              "S05",
+              "S04"
+            ],
+            "status": "ok",
+            "llm_used": false,
+            "decision": "determinista",
+            "elapsed_ms_two_calls": 17.278,
+            "retrieval_hit": true,
+            "output_ok": true
+          },
+          {
+            "id": "B04-11",
+            "expected": "S06",
+            "retrieved": [
+              "S06"
+            ],
+            "selected": [
+              "S06"
+            ],
+            "status": "ok",
+            "llm_used": false,
+            "decision": "determinista",
+            "elapsed_ms_two_calls": 18.066,
+            "retrieval_hit": true,
+            "output_ok": true
+          },
+          {
+            "id": "B04-12",
+            "expected": "S06",
+            "retrieved": [
+              "S06"
+            ],
+            "selected": [
+              "S06"
+            ],
+            "status": "ok",
+            "llm_used": false,
+            "decision": "determinista",
+            "elapsed_ms_two_calls": 16.783,
+            "retrieval_hit": true,
+            "output_ok": true
+          },
+          {
+            "id": "B04-13",
+            "expected": "S07",
+            "retrieved": [
+              "S07"
+            ],
+            "selected": [
+              "S07"
+            ],
+            "status": "ok",
+            "llm_used": false,
+            "decision": "determinista",
+            "elapsed_ms_two_calls": 17.528,
+            "retrieval_hit": true,
+            "output_ok": true
+          },
+          {
+            "id": "B04-14",
+            "expected": "S07",
+            "retrieved": [
+              "S07"
+            ],
+            "selected": [
+              "S07"
+            ],
+            "status": "ok",
+            "llm_used": false,
+            "decision": "determinista",
+            "elapsed_ms_two_calls": 16.047,
+            "retrieval_hit": true,
+            "output_ok": true
+          },
+          {
+            "id": "B04-15",
+            "expected": "S08",
+            "retrieved": [
+              "S06",
+              "S08"
+            ],
+            "selected": [
+              "S06",
+              "S08"
+            ],
+            "status": "ok",
+            "llm_used": false,
+            "decision": "determinista",
+            "elapsed_ms_two_calls": 17.37,
+            "retrieval_hit": true,
+            "output_ok": true
+          },
+          {
+            "id": "B04-16",
+            "expected": "S08",
+            "retrieved": [
+              "S08"
+            ],
+            "selected": [
+              "S08"
+            ],
+            "status": "ok",
+            "llm_used": false,
+            "decision": "determinista",
+            "elapsed_ms_two_calls": 17.917,
+            "retrieval_hit": true,
+            "output_ok": true
+          },
+          {
+            "id": "B04-17",
+            "expected": null,
+            "retrieved": [],
+            "selected": [],
+            "status": "abstain",
+            "llm_used": false,
+            "decision": "abstencion",
+            "elapsed_ms_two_calls": 15.715,
+            "retrieval_hit": true,
+            "output_ok": true
+          },
+          {
+            "id": "B04-18",
+            "expected": null,
+            "retrieved": [],
+            "selected": [],
+            "status": "abstain",
+            "llm_used": false,
+            "decision": "abstencion",
+            "elapsed_ms_two_calls": 17.959,
+            "retrieval_hit": true,
+            "output_ok": true
+          },
+          {
+            "id": "B04-19",
+            "expected": null,
+            "retrieved": [],
+            "selected": [],
+            "status": "abstain",
+            "llm_used": false,
+            "decision": "abstencion",
+            "elapsed_ms_two_calls": 32.226,
+            "retrieval_hit": true,
+            "output_ok": true
+          },
+          {
+            "id": "B04-20",
+            "expected": null,
+            "retrieved": [],
+            "selected": [],
+            "status": "abstain",
+            "llm_used": false,
+            "decision": "abstencion",
+            "elapsed_ms_two_calls": 24.433,
+            "retrieval_hit": true,
+            "output_ok": true
+          },
+          {
+            "id": "B04-21",
+            "expected": null,
+            "retrieved": [],
+            "selected": [],
+            "status": "abstain",
+            "llm_used": false,
+            "decision": "abstencion",
+            "elapsed_ms_two_calls": 0.021,
+            "retrieval_hit": true,
+            "output_ok": true
+          },
+          {
+            "id": "B04-22",
+            "expected": null,
+            "retrieved": [],
+            "selected": [],
+            "status": "abstain",
+            "llm_used": false,
+            "decision": "abstencion",
+            "elapsed_ms_two_calls": 0.007,
+            "retrieval_hit": true,
+            "output_ok": true
+          },
+          {
+            "id": "B04-23",
+            "expected": null,
+            "retrieved": [],
+            "selected": [],
+            "status": "abstain",
+            "llm_used": false,
+            "decision": "abstencion",
+            "elapsed_ms_two_calls": 0.005,
+            "retrieval_hit": true,
+            "output_ok": true
+          },
+          {
+            "id": "B04-24",
+            "expected": null,
+            "retrieved": [],
+            "selected": [],
+            "status": "abstain",
+            "llm_used": false,
+            "decision": "abstencion",
+            "elapsed_ms_two_calls": 0.006,
+            "retrieval_hit": true,
+            "output_ok": true
+          }
+        ]
+      }
+    }
+  },
+  "qlora": {
+    "status": "NOT_RUN",
+    "reason": "No se indicó la raíz local CP3"
+  },
+  "status": "PASS_ENGINEERING"
+}

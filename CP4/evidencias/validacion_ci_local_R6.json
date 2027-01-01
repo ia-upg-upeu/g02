@@ -1,0 +1,42 @@
+{
+  "version": "R6",
+  "date_utc": "2027-01-01T15:23:41.840849+00:00",
+  "platform": "Linux",
+  "scope": "Pruebas públicas en venv limpio con requirements-ci.txt; no es ejecución de GitHub Actions ni prueba QLoRA real.",
+  "requirements": [
+    "fastapi==0.141.1",
+    "uvicorn==0.52.1",
+    "pydantic==2.13.4",
+    "httpx==0.28.1",
+    "numpy==2.3.5",
+    "faiss-cpu==1.12.0"
+  ],
+  "status": "PASS",
+  "tests_passed": 99,
+  "suites": [
+    {
+      "suite": "test_e05.py",
+      "tests": 62,
+      "elapsed_seconds": 0.092,
+      "status": "PASS"
+    },
+    {
+      "suite": "test_r3.py",
+      "tests": 16,
+      "elapsed_seconds": 0.028,
+      "status": "PASS"
+    },
+    {
+      "suite": "test_r5.py",
+      "tests": 10,
+      "elapsed_seconds": 0.091,
+      "status": "PASS"
+    },
+    {
+      "suite": "test_r6_public.py",
+      "tests": 11,
+      "elapsed_seconds": 0.045,
+      "status": "PASS"
+    }
+  ]
+}

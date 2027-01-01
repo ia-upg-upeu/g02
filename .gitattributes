@@ -1,0 +1,4 @@
+app/data/*.json -text
+data/corpus_metadata.json -text
+data/embedding_manifest.json -text
+eval/b04.json -text

@@ -1,0 +1,19 @@
+{
+  "revision": "R5",
+  "retrieval": {
+    "k": 3,
+    "threshold": 0.45,
+    "dimension": 384,
+    "chunk_chars": 450,
+    "overlap": 50,
+    "backend": "FAISS IndexFlatIP",
+    "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42"
+  },
+  "scope": "artificial",
+  "excluded_topic_codes": [
+    "07",
+    "S3"
+  ],
+  "port": 8767
+}

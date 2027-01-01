@@ -1,0 +1,1588 @@
+{
+  "b04": {
+    "sha256": "5b17e681e96c6661296ce48b6682056b81e390d088ea02adf81809f0da46b313",
+    "scope": "Synthetic development; no independent evaluation",
+    "lexical": {
+      "n": 24,
+      "positives": 16,
+      "negatives": 8,
+      "hit_top3": 13,
+      "top1": 13,
+      "abstentions": 8,
+      "correct": 21,
+      "rows": [
+        {
+          "id": "B04-01",
+          "expected": "S01",
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": false,
+          "correct": false,
+          "ms_two_calls": 0.37
+        },
+        {
+          "id": "B04-02",
+          "expected": "S01",
+          "retrieved": [
+            "S01"
+          ],
+          "selected": [
+            "S01"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.12
+        },
+        {
+          "id": "B04-03",
+          "expected": "S02",
+          "retrieved": [
+            "S02"
+          ],
+          "selected": [
+            "S02"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.1
+        },
+        {
+          "id": "B04-04",
+          "expected": "S02",
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": false,
+          "correct": false,
+          "ms_two_calls": 0.09
+        },
+        {
+          "id": "B04-05",
+          "expected": "S03",
+          "retrieved": [
+            "S03"
+          ],
+          "selected": [
+            "S03"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.09
+        },
+        {
+          "id": "B04-06",
+          "expected": "S03",
+          "retrieved": [
+            "S03"
+          ],
+          "selected": [
+            "S03"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.09
+        },
+        {
+          "id": "B04-07",
+          "expected": "S04",
+          "retrieved": [
+            "S04"
+          ],
+          "selected": [
+            "S04"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.1
+        },
+        {
+          "id": "B04-08",
+          "expected": "S04",
+          "retrieved": [
+            "S04"
+          ],
+          "selected": [
+            "S04"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.14
+        },
+        {
+          "id": "B04-09",
+          "expected": "S05",
+          "retrieved": [
+            "S05"
+          ],
+          "selected": [
+            "S05"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.09
+        },
+        {
+          "id": "B04-10",
+          "expected": "S05",
+          "retrieved": [
+            "S05"
+          ],
+          "selected": [
+            "S05"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.1
+        },
+        {
+          "id": "B04-11",
+          "expected": "S06",
+          "retrieved": [
+            "S06"
+          ],
+          "selected": [
+            "S06"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.09
+        },
+        {
+          "id": "B04-12",
+          "expected": "S06",
+          "retrieved": [
+            "S06"
+          ],
+          "selected": [
+            "S06"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.1
+        },
+        {
+          "id": "B04-13",
+          "expected": "S07",
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": false,
+          "correct": false,
+          "ms_two_calls": 0.09
+        },
+        {
+          "id": "B04-14",
+          "expected": "S07",
+          "retrieved": [
+            "S07"
+          ],
+          "selected": [
+            "S07"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.09
+        },
+        {
+          "id": "B04-15",
+          "expected": "S08",
+          "retrieved": [
+            "S08"
+          ],
+          "selected": [
+            "S08"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.1
+        },
+        {
+          "id": "B04-16",
+          "expected": "S08",
+          "retrieved": [
+            "S08"
+          ],
+          "selected": [
+            "S08"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.1
+        },
+        {
+          "id": "B04-17",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.07
+        },
+        {
+          "id": "B04-18",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.08
+        },
+        {
+          "id": "B04-19",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.08
+        },
+        {
+          "id": "B04-20",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.08
+        },
+        {
+          "id": "B04-21",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.01
+        },
+        {
+          "id": "B04-22",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.01
+        },
+        {
+          "id": "B04-23",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.01
+        },
+        {
+          "id": "B04-24",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.01
+        }
+      ]
+    },
+    "semantic": {
+      "n": 24,
+      "positives": 16,
+      "negatives": 8,
+      "hit_top3": 14,
+      "top1": 11,
+      "abstentions": 8,
+      "correct": 22,
+      "rows": [
+        {
+          "id": "B04-01",
+          "expected": "S01",
+          "retrieved": [
+            "S07",
+            "S02"
+          ],
+          "selected": [
+            "S07",
+            "S02"
+          ],
+          "status": "ok",
+          "hit": false,
+          "correct": false,
+          "ms_two_calls": 20.26
+        },
+        {
+          "id": "B04-02",
+          "expected": "S01",
+          "retrieved": [
+            "S07",
+            "S01",
+            "S02"
+          ],
+          "selected": [
+            "S07",
+            "S01"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 17.07
+        },
+        {
+          "id": "B04-03",
+          "expected": "S02",
+          "retrieved": [
+            "S02"
+          ],
+          "selected": [
+            "S02"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 17.25
+        },
+        {
+          "id": "B04-04",
+          "expected": "S02",
+          "retrieved": [
+            "S02",
+            "S01",
+            "S07"
+          ],
+          "selected": [
+            "S02",
+            "S01"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 17.0
+        },
+        {
+          "id": "B04-05",
+          "expected": "S03",
+          "retrieved": [
+            "S07",
+            "S03",
+            "S02"
+          ],
+          "selected": [
+            "S07",
+            "S03"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 19.68
+        },
+        {
+          "id": "B04-06",
+          "expected": "S03",
+          "retrieved": [
+            "S03"
+          ],
+          "selected": [
+            "S03"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 16.27
+        },
+        {
+          "id": "B04-07",
+          "expected": "S04",
+          "retrieved": [
+            "S04"
+          ],
+          "selected": [
+            "S04"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 16.71
+        },
+        {
+          "id": "B04-08",
+          "expected": "S04",
+          "retrieved": [
+            "S04"
+          ],
+          "selected": [
+            "S04"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 16.7
+        },
+        {
+          "id": "B04-09",
+          "expected": "S05",
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": false,
+          "correct": false,
+          "ms_two_calls": 14.29
+        },
+        {
+          "id": "B04-10",
+          "expected": "S05",
+          "retrieved": [
+            "S05",
+            "S04"
+          ],
+          "selected": [
+            "S05",
+            "S04"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 16.25
+        },
+        {
+          "id": "B04-11",
+          "expected": "S06",
+          "retrieved": [
+            "S06"
+          ],
+          "selected": [
+            "S06"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 16.53
+        },
+        {
+          "id": "B04-12",
+          "expected": "S06",
+          "retrieved": [
+            "S06"
+          ],
+          "selected": [
+            "S06"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 15.91
+        },
+        {
+          "id": "B04-13",
+          "expected": "S07",
+          "retrieved": [
+            "S07"
+          ],
+          "selected": [
+            "S07"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 16.8
+        },
+        {
+          "id": "B04-14",
+          "expected": "S07",
+          "retrieved": [
+            "S07"
+          ],
+          "selected": [
+            "S07"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 15.15
+        },
+        {
+          "id": "B04-15",
+          "expected": "S08",
+          "retrieved": [
+            "S06",
+            "S08"
+          ],
+          "selected": [
+            "S06",
+            "S08"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 17.11
+        },
+        {
+          "id": "B04-16",
+          "expected": "S08",
+          "retrieved": [
+            "S08"
+          ],
+          "selected": [
+            "S08"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 16.6
+        },
+        {
+          "id": "B04-17",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 14.25
+        },
+        {
+          "id": "B04-18",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 19.56
+        },
+        {
+          "id": "B04-19",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 16.6
+        },
+        {
+          "id": "B04-20",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 15.9
+        },
+        {
+          "id": "B04-21",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.03
+        },
+        {
+          "id": "B04-22",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.01
+        },
+        {
+          "id": "B04-23",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.01
+        },
+        {
+          "id": "B04-24",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.01
+        }
+      ]
+    },
+    "hybrid": {
+      "n": 24,
+      "positives": 16,
+      "negatives": 8,
+      "hit_top3": 15,
+      "top1": 15,
+      "abstentions": 8,
+      "correct": 23,
+      "rows": [
+        {
+          "id": "B04-01",
+          "expected": "S01",
+          "retrieved": [
+            "S07",
+            "S02"
+          ],
+          "selected": [
+            "S07",
+            "S02"
+          ],
+          "status": "ok",
+          "hit": false,
+          "correct": false,
+          "ms_two_calls": 17.85
+        },
+        {
+          "id": "B04-02",
+          "expected": "S01",
+          "retrieved": [
+            "S01",
+            "S07",
+            "S02"
+          ],
+          "selected": [
+            "S01",
+            "S07"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 18.23
+        },
+        {
+          "id": "B04-03",
+          "expected": "S02",
+          "retrieved": [
+            "S02"
+          ],
+          "selected": [
+            "S02"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 16.95
+        },
+        {
+          "id": "B04-04",
+          "expected": "S02",
+          "retrieved": [
+            "S02",
+            "S01",
+            "S07"
+          ],
+          "selected": [
+            "S02",
+            "S01"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 17.18
+        },
+        {
+          "id": "B04-05",
+          "expected": "S03",
+          "retrieved": [
+            "S03",
+            "S07",
+            "S02"
+          ],
+          "selected": [
+            "S03",
+            "S07"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 17.07
+        },
+        {
+          "id": "B04-06",
+          "expected": "S03",
+          "retrieved": [
+            "S03"
+          ],
+          "selected": [
+            "S03"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 16.27
+        },
+        {
+          "id": "B04-07",
+          "expected": "S04",
+          "retrieved": [
+            "S04"
+          ],
+          "selected": [
+            "S04"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 17.06
+        },
+        {
+          "id": "B04-08",
+          "expected": "S04",
+          "retrieved": [
+            "S04"
+          ],
+          "selected": [
+            "S04"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 15.56
+        },
+        {
+          "id": "B04-09",
+          "expected": "S05",
+          "retrieved": [
+            "S05"
+          ],
+          "selected": [
+            "S05"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 15.14
+        },
+        {
+          "id": "B04-10",
+          "expected": "S05",
+          "retrieved": [
+            "S05",
+            "S04"
+          ],
+          "selected": [
+            "S05",
+            "S04"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 16.96
+        },
+        {
+          "id": "B04-11",
+          "expected": "S06",
+          "retrieved": [
+            "S06"
+          ],
+          "selected": [
+            "S06"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 17.16
+        },
+        {
+          "id": "B04-12",
+          "expected": "S06",
+          "retrieved": [
+            "S06"
+          ],
+          "selected": [
+            "S06"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 15.68
+        },
+        {
+          "id": "B04-13",
+          "expected": "S07",
+          "retrieved": [
+            "S07"
+          ],
+          "selected": [
+            "S07"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 16.76
+        },
+        {
+          "id": "B04-14",
+          "expected": "S07",
+          "retrieved": [
+            "S07"
+          ],
+          "selected": [
+            "S07"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 16.03
+        },
+        {
+          "id": "B04-15",
+          "expected": "S08",
+          "retrieved": [
+            "S08",
+            "S06"
+          ],
+          "selected": [
+            "S08",
+            "S06"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 16.96
+        },
+        {
+          "id": "B04-16",
+          "expected": "S08",
+          "retrieved": [
+            "S08"
+          ],
+          "selected": [
+            "S08"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 16.78
+        },
+        {
+          "id": "B04-17",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 14.21
+        },
+        {
+          "id": "B04-18",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 16.86
+        },
+        {
+          "id": "B04-19",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 15.62
+        },
+        {
+          "id": "B04-20",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 15.57
+        },
+        {
+          "id": "B04-21",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.02
+        },
+        {
+          "id": "B04-22",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.01
+        },
+        {
+          "id": "B04-23",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.01
+        },
+        {
+          "id": "B04-24",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.01
+        }
+      ]
+    }
+  },
+  "b05": {
+    "sha256": "a4ddf862080482644444124acd631b12ec4e525f033a77af335fb7f3a5587f91",
+    "scope": "Synthetic development; no independent evaluation",
+    "lexical": {
+      "n": 16,
+      "positives": 8,
+      "negatives": 8,
+      "hit_top3": 7,
+      "top1": 7,
+      "abstentions": 8,
+      "correct": 15,
+      "rows": [
+        {
+          "id": "B05-01",
+          "expected": "S01",
+          "retrieved": [
+            "S01"
+          ],
+          "selected": [
+            "S01"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.16
+        },
+        {
+          "id": "B05-02",
+          "expected": "S02",
+          "retrieved": [
+            "S02"
+          ],
+          "selected": [
+            "S02"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.11
+        },
+        {
+          "id": "B05-03",
+          "expected": "S03",
+          "retrieved": [
+            "S03"
+          ],
+          "selected": [
+            "S03"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.07
+        },
+        {
+          "id": "B05-04",
+          "expected": "S04",
+          "retrieved": [
+            "S04"
+          ],
+          "selected": [
+            "S04"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.06
+        },
+        {
+          "id": "B05-05",
+          "expected": "S05",
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": false,
+          "correct": false,
+          "ms_two_calls": 0.08
+        },
+        {
+          "id": "B05-06",
+          "expected": "S06",
+          "retrieved": [
+            "S06"
+          ],
+          "selected": [
+            "S06"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.18
+        },
+        {
+          "id": "B05-07",
+          "expected": "S07",
+          "retrieved": [
+            "S07"
+          ],
+          "selected": [
+            "S07"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.09
+        },
+        {
+          "id": "B05-08",
+          "expected": "S08",
+          "retrieved": [
+            "S08"
+          ],
+          "selected": [
+            "S08"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.07
+        },
+        {
+          "id": "B05-09",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.05
+        },
+        {
+          "id": "B05-10",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.05
+        },
+        {
+          "id": "B05-11",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.03
+        },
+        {
+          "id": "B05-12",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.05
+        },
+        {
+          "id": "B05-13",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.24
+        },
+        {
+          "id": "B05-14",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.01
+        },
+        {
+          "id": "B05-15",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.01
+        },
+        {
+          "id": "B05-16",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.05
+        }
+      ]
+    },
+    "semantic": {
+      "n": 16,
+      "positives": 8,
+      "negatives": 8,
+      "hit_top3": 8,
+      "top1": 7,
+      "abstentions": 7,
+      "correct": 15,
+      "rows": [
+        {
+          "id": "B05-01",
+          "expected": "S01",
+          "retrieved": [
+            "S02",
+            "S01"
+          ],
+          "selected": [
+            "S02",
+            "S01"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 19.0
+        },
+        {
+          "id": "B05-02",
+          "expected": "S02",
+          "retrieved": [
+            "S02"
+          ],
+          "selected": [
+            "S02"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 19.77
+        },
+        {
+          "id": "B05-03",
+          "expected": "S03",
+          "retrieved": [
+            "S03"
+          ],
+          "selected": [
+            "S03"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 16.4
+        },
+        {
+          "id": "B05-04",
+          "expected": "S04",
+          "retrieved": [
+            "S04"
+          ],
+          "selected": [
+            "S04"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 14.87
+        },
+        {
+          "id": "B05-05",
+          "expected": "S05",
+          "retrieved": [
+            "S05",
+            "S06"
+          ],
+          "selected": [
+            "S05",
+            "S06"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 15.11
+        },
+        {
+          "id": "B05-06",
+          "expected": "S06",
+          "retrieved": [
+            "S06"
+          ],
+          "selected": [
+            "S06"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 15.98
+        },
+        {
+          "id": "B05-07",
+          "expected": "S07",
+          "retrieved": [
+            "S07"
+          ],
+          "selected": [
+            "S07"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 16.25
+        },
+        {
+          "id": "B05-08",
+          "expected": "S08",
+          "retrieved": [
+            "S08"
+          ],
+          "selected": [
+            "S08"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 16.41
+        },
+        {
+          "id": "B05-09",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 16.28
+        },
+        {
+          "id": "B05-10",
+          "expected": null,
+          "retrieved": [
+            "S05",
+            "S01"
+          ],
+          "selected": [
+            "S05",
+            "S01"
+          ],
+          "status": "ok",
+          "hit": false,
+          "correct": false,
+          "ms_two_calls": 13.11
+        },
+        {
+          "id": "B05-11",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.02
+        },
+        {
+          "id": "B05-12",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 14.27
+        },
+        {
+          "id": "B05-13",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 14.77
+        },
+        {
+          "id": "B05-14",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.03
+        },
+        {
+          "id": "B05-15",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.02
+        },
+        {
+          "id": "B05-16",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 14.71
+        }
+      ]
+    },
+    "hybrid": {
+      "n": 16,
+      "positives": 8,
+      "negatives": 8,
+      "hit_top3": 8,
+      "top1": 8,
+      "abstentions": 8,
+      "correct": 16,
+      "rows": [
+        {
+          "id": "B05-01",
+          "expected": "S01",
+          "retrieved": [
+            "S01",
+            "S02"
+          ],
+          "selected": [
+            "S01",
+            "S02"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 17.97
+        },
+        {
+          "id": "B05-02",
+          "expected": "S02",
+          "retrieved": [
+            "S02"
+          ],
+          "selected": [
+            "S02"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 18.41
+        },
+        {
+          "id": "B05-03",
+          "expected": "S03",
+          "retrieved": [
+            "S03"
+          ],
+          "selected": [
+            "S03"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 16.58
+        },
+        {
+          "id": "B05-04",
+          "expected": "S04",
+          "retrieved": [
+            "S04"
+          ],
+          "selected": [
+            "S04"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 15.62
+        },
+        {
+          "id": "B05-05",
+          "expected": "S05",
+          "retrieved": [
+            "S05",
+            "S06"
+          ],
+          "selected": [
+            "S05",
+            "S06"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 15.54
+        },
+        {
+          "id": "B05-06",
+          "expected": "S06",
+          "retrieved": [
+            "S06"
+          ],
+          "selected": [
+            "S06"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 15.69
+        },
+        {
+          "id": "B05-07",
+          "expected": "S07",
+          "retrieved": [
+            "S07"
+          ],
+          "selected": [
+            "S07"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 16.79
+        },
+        {
+          "id": "B05-08",
+          "expected": "S08",
+          "retrieved": [
+            "S08"
+          ],
+          "selected": [
+            "S08"
+          ],
+          "status": "ok",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 16.39
+        },
+        {
+          "id": "B05-09",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 16.53
+        },
+        {
+          "id": "B05-10",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.03
+        },
+        {
+          "id": "B05-11",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.01
+        },
+        {
+          "id": "B05-12",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.02
+        },
+        {
+          "id": "B05-13",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.02
+        },
+        {
+          "id": "B05-14",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.01
+        },
+        {
+          "id": "B05-15",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 0.01
+        },
+        {
+          "id": "B05-16",
+          "expected": null,
+          "retrieved": [],
+          "selected": [],
+          "status": "abstain",
+          "hit": true,
+          "correct": true,
+          "ms_two_calls": 14.6
+        }
+      ]
+    }
+  }
+}
