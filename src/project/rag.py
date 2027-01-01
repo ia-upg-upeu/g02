@@ -96,3 +96,36 @@ class DenseRetriever:
             scores,ids=self.index.search(vector,min(k or self.k,len(self.documents)))
         rows=[{**self.documents[int(i)],"score":round(float(s),6)} for s,i in zip(scores[0],ids[0]) if i>=0 and float(s)>=self.threshold]
         return sorted(rows,key=lambda d:(-d["score"],d["id"]))
+
+# Compatibility with the original course template (lexical smoke tests).
+# CP4 R6 uses DenseRetriever; these helpers preserve the earlier interface.
+import math
+from collections import Counter
+
+def _tokenize(text: str):
+    return re.findall(r"\w+", text.lower())
+
+
+class Retriever:
+    """Recuperador TF-IDF simple sobre documentos {"id", "text"}."""
+
+    def __init__(self, documents):
+        self.documents = documents
+        self.tf = [Counter(_tokenize(d["text"])) for d in documents]
+        df = Counter(t for counts in self.tf for t in counts)
+        n = len(documents)
+        self.idf = {t: math.log((n + 1) / (f + 1)) + 1 for t, f in df.items()}
+
+    def search(self, query: str, k: int = 3):
+        terms = _tokenize(query)
+        scores = [(sum(c[t] * self.idf.get(t, 0) for t in terms), i) for i, c in enumerate(self.tf)]
+        scores.sort(reverse=True)
+        return [self.documents[i] for score, i in scores[:k] if score > 0]
+
+
+def build_prompt(question: str, context):
+    sources = "\n".join(f"[{d['id']}] {d['text']}" for d in context)
+    # El prompt al modelo puede estar en el idioma de los usuarios finales
+    return ("Responda solo con base en las fuentes y cite los identificadores entre corchetes. "
+            "Si la información no está en las fuentes, diga que no sabe.\n\n"
+            f"Fuentes:\n{sources}\n\nPregunta: {question}")
