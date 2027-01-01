@@ -212,12 +212,14 @@ Ejemplos artificiales: proporción 37/50 → 74%; consulta horizonte T+60 → S0
 | T+60 triaje | 28 361 | 222.29 | 191.50 | 13.85% |
 | T+60 solicitudes | 28 361 | 217.52 | 186.46 | 14.28% |
 
-MAE en minutos; comparación pareada sobre cohorte estricta R6, retrospectiva previamente examinada. No comparar directamente con MAE históricos CP2 de distinta población. El sesgo negativo y degradación P90 en T+60 impiden promoción. B04: 23/24 respuestas correctas con híbrido frente a 21/24 léxico y 22/24 semántico; B05: 16/16, bancos artificiales de desarrollo. Preparación Linux: 119 pruebas privadas, API real y RAG PASS; QLoRA R6 Windows requiere su reporte específico. No se declara validez clínica ni evaluación independiente.
+MAE en minutos; comparación pareada sobre cohorte estricta R6, retrospectiva previamente examinada. No comparar directamente con MAE históricos CP2 de distinta población. El sesgo negativo y degradación P90 en T+60 impiden promoción. B04: 23/24 respuestas correctas con híbrido frente a 21/24 léxico y 22/24 semántico; B05: 16/16, bancos artificiales de desarrollo. Preparación Linux y validación Windows: 119 pruebas privadas aprobadas; API y RAG PASS. En Windows, QLoRA quedó en REVIEW: 13 contratos aprobados, una selección aceptada y un respaldo determinista en dos consultas ambiguas. La CI remota original y la de CP4 se aprobaron en el commit `c824dd6d68c934ed9868ba471530213afc510784` (99 pruebas CP4 y cuatro originales). No se declara validez clínica ni evaluación independiente.
 
 - [Aplicación y guía CP4 R6](CP4/README.md).
 - [Resultados y metodología](docs/RESULTADOS_R6.md); [decisiones](docs/decisions.md); [experimentos](docs/experiments.md).
 - [Benchmark agregado](CP4/evidencias/benchmark_R6_agregado.json), [evaluación RAG](CP4/evidencias/rag_R6.json), [evidencia de preparación](CP4/evidencias/validacion_preparacion_R6.json), [99 pruebas públicas en entorno limpio](CP4/evidencias/validacion_ci_local_R6.json).
-- [Guion de sustentación de cinco minutos](docs/CP4_GUION_5_MIN_R6.md).
+- [Validación Windows R6 agregada](CP4/evidencias/validacion_windows_R6_agregada.json).
+- [Informe académico final CP4 R6](docs/report/CP4_SIAGE_IA_INFORME_FINAL_R6.docx).
+- [Presentación CP4 R6 con demostración de software en video integrado](docs/presentations/CP4_SIAGE_IA_PRESENTACION_VIDEO_R6.pptx).
 
 ## 7. Resultados, riesgos y limitaciones
 
@@ -244,6 +246,8 @@ python -m unittest discover -s tests -p test_r6_public.py -v
 Demostración completa privada: extraer CP4_SIAGE_IA_R6, instalar con el BAT incluido `VALIDAR_E_INICIAR_R6.bat` y abrir http://127.0.0.1:8768. El paquete completo utiliza el entorno CP3, tres artefactos CP2, tres candidatos R6 y snapshot público de embeddings. Solo acceso autorizado: no publicar el paquete privado ni pesos, catálogo de contexto, detalle por mes/tópico ni bases nominales. El repositorio conserva código y métricas académicas agregadas; sin estos artefactos privados la predicción nueva se abstiene y la comparación candidata no está disponible. El demo documental puede iniciarse con el snapshot público en modo determinista, según CP4/README.md. `.env.example` documenta configuración. La validación completa se registra separadamente.
 
 ## 9. Informe final
+
+El informe académico del CP4 está disponible en la sección 6; no sustituye el informe científico de la entrega Final.
 
 El informe científico y el proyecto Overleaf se incorporarán conforme al cronograma académico.
 

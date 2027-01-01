@@ -20,9 +20,14 @@ Abrir http://127.0.0.1:8768. Esta modalidad usa el modelo público local de embe
 ## Evidencia
 - [Benchmark agregado](evidencias/benchmark_R6_agregado.json)
 - [Resultados RAG B04/B05](evidencias/rag_R6.json)
-- [99 pruebas públicas en entorno limpio](evidencias/validacion_ci_local_R6.json) — CI remota pendiente.
+- [99 pruebas públicas en entorno limpio](evidencias/validacion_ci_local_R6.json) — CI remota original y CP4 aprobadas en `c824dd6d68c934ed9868ba471530213afc510784` (99 pruebas CP4 y cuatro originales).
 - [Preparación real Linux](evidencias/validacion_preparacion_R6.json)
 - [Resultados completos interpretados](../docs/RESULTADOS_R6.md)
 - [Arquitectura y decisiones](../docs/decisions.md)
-- [Guion cinco minutos](../docs/CP4_GUION_5_MIN_R6.md)
-La ejecución Windows se incorpora como evidencia agregada al publicar; PASS de ingeniería no equivale a aptitud para producción.
+- [Validación Windows R6 agregada](evidencias/validacion_windows_R6_agregada.json): 119 pruebas aprobadas; QLoRA REVIEW (13 contratos aprobados, una selección aceptada y un respaldo determinista en dos casos ambiguos).
+
+## Entrega académica
+- [Informe académico final R6](../docs/report/CP4_SIAGE_IA_INFORME_FINAL_R6.docx)
+- [Presentación R6 con video integrado](../docs/presentations/CP4_SIAGE_IA_PRESENTACION_VIDEO_R6.pptx)
+
+PASS de ingeniería no equivale a aptitud para producción.
