@@ -1,0 +1,27 @@
+{
+  "source": "SIAGE_IA_CP2_INTEGRADO_AUDITADO_R1.zip: private/cp2_predictive/evaluation.json, main",
+  "source_sha256": "3421c542798dbbe1d2bf311529b3f4c55c121091a48a5693c6741977f5bf5e15",
+  "rows": [
+    {
+      "variant": "T0",
+      "n": 44103,
+      "mae": 559.7611413301828,
+      "baseline": 576.4649570324015,
+      "r2": 0.010436020639644883
+    },
+    {
+      "variant": "T60_triaje",
+      "n": 32644,
+      "mae": 719.7441371106266,
+      "baseline": 720.2840644528857,
+      "r2": 0.005457028091263139
+    },
+    {
+      "variant": "T60_solicitudes",
+      "n": 32644,
+      "mae": 698.1339495205117,
+      "baseline": 720.2840644528857,
+      "r2": 0.04542604747577861
+    }
+  ]
+}

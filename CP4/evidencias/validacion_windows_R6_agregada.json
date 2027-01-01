@@ -1,0 +1,50 @@
+{
+  "version": "R6",
+  "date_utc": "2027-01-01T15:30:08Z",
+  "platform": "Windows",
+  "status": "REVIEW",
+  "unit_tests_passed": 119,
+  "http_endpoints_passed": 9,
+  "http_contracts_passed": 13,
+  "candidate_cases_passed": 3,
+  "reject_non_artificial": true,
+  "rag": {
+    "status": "PASS",
+    "results": {
+      "b04": {
+        "n": 24,
+        "positives": 16,
+        "negatives": 8,
+        "hit_top3": 15,
+        "top1": 15,
+        "abstentions": 8,
+        "correct": 23
+      },
+      "b05": {
+        "n": 16,
+        "positives": 8,
+        "negatives": 8,
+        "hit_top3": 8,
+        "top1": 8,
+        "abstentions": 8,
+        "correct": 16
+      }
+    },
+    "config": {
+      "backend": "FAISS IndexFlatIP",
+      "k": 3,
+      "threshold": 0.45,
+      "dimension": 384,
+      "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+      "fusion": "RRF"
+    }
+  },
+  "qlora": {
+    "status": "REVIEW",
+    "contracts_passed": 13,
+    "ambiguous_cases": 2,
+    "accepted": 1,
+    "fallback": 1
+  },
+  "scope": "Pruebas de ingeniería en casos artificiales; no uso asistencial ni evaluación independiente."
+}

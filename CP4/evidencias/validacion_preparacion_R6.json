@@ -1,0 +1,237 @@
+{
+  "version": "R6",
+  "date_utc": "2027-01-01T15:15:54Z",
+  "python": "3.12.16",
+  "platform": "Linux",
+  "scope": "Ingeniería y bancos artificiales; no aprobación clínica ni validación prospectiva.",
+  "unit_tests": {
+    "status": "PASS",
+    "summary": "Ran 119 tests in 1.213s"
+  },
+  "http": {
+    "status": "PASS",
+    "retriever": "Híbrido TF-IDF + FAISS IndexFlatIP (RRF)",
+    "endpoints": {
+      "/": 200,
+      "/static/app.js": 200,
+      "/static/style.css": 200,
+      "/api/status": 200,
+      "/api/tools": 200,
+      "/api/predictor": 200,
+      "/api/analysis": 200,
+      "/api/candidate": 200,
+      "/api/telemetry": 200
+    },
+    "contracts": [
+      {
+        "case": "conversion",
+        "check": "PASS",
+        "status": "ok",
+        "value": "198",
+        "sources": [
+          "S03"
+        ],
+        "llm_used": false,
+        "decision": "ruta_determinista_verificada",
+        "elapsed_s": 0.002
+      },
+      {
+        "case": "documental_T60",
+        "check": "PASS",
+        "status": "ok",
+        "value": null,
+        "sources": [
+          "S02"
+        ],
+        "llm_used": false,
+        "decision": "ruta_determinista_verificada",
+        "elapsed_s": 0.021
+      },
+      {
+        "case": "predictor_T0",
+        "check": "PASS",
+        "status": "ok",
+        "value": "304.43",
+        "sources": [
+          "S01"
+        ],
+        "llm_used": false,
+        "decision": "ruta_determinista_verificada",
+        "elapsed_s": 0.002
+      },
+      {
+        "case": "predictor_T60",
+        "check": "PASS",
+        "status": "ok",
+        "value": "225.55",
+        "sources": [
+          "S02"
+        ],
+        "llm_used": false,
+        "decision": "ruta_determinista_verificada",
+        "elapsed_s": 0.002
+      },
+      {
+        "case": "abstencion_denominador",
+        "check": "PASS",
+        "status": "abstain",
+        "value": null,
+        "sources": [],
+        "llm_used": false,
+        "decision": "abstencion",
+        "elapsed_s": 0.001
+      },
+      {
+        "case": "abstencion_sin_fuente",
+        "check": "PASS",
+        "status": "abstain",
+        "value": null,
+        "sources": [],
+        "llm_used": false,
+        "decision": "abstencion",
+        "elapsed_s": 0.011
+      },
+      {
+        "case": "abstencion_privacidad",
+        "check": "PASS",
+        "status": "abstain",
+        "value": null,
+        "sources": [],
+        "llm_used": false,
+        "decision": "abstencion",
+        "elapsed_s": 0.002
+      },
+      {
+        "case": "abstencion_predictor",
+        "check": "PASS",
+        "status": "abstain",
+        "value": null,
+        "sources": [],
+        "llm_used": false,
+        "decision": "abstencion",
+        "elapsed_s": 0.001
+      },
+      {
+        "case": "inferencia_T0",
+        "check": "PASS",
+        "status": "ok",
+        "value": "304.43",
+        "sources": [
+          "S01",
+          "S03"
+        ],
+        "llm_used": false,
+        "decision": "ruta_determinista_verificada",
+        "elapsed_s": 0.063
+      },
+      {
+        "case": "inferencia_T60_triaje",
+        "check": "PASS",
+        "status": "ok",
+        "value": "225.55",
+        "sources": [
+          "S02",
+          "S03"
+        ],
+        "llm_used": false,
+        "decision": "ruta_determinista_verificada",
+        "elapsed_s": 0.022
+      },
+      {
+        "case": "inferencia_T60_solicitudes",
+        "check": "PASS",
+        "status": "ok",
+        "value": "208.77",
+        "sources": [
+          "S02",
+          "S03"
+        ],
+        "llm_used": false,
+        "decision": "ruta_determinista_verificada",
+        "elapsed_s": 0.022
+      },
+      {
+        "case": "inferencia_abstencion",
+        "check": "PASS",
+        "status": "abstain",
+        "value": null,
+        "sources": [],
+        "llm_used": false,
+        "decision": "abstencion",
+        "elapsed_s": 0.002
+      },
+      {
+        "case": "alcance_trauma_shock",
+        "check": "PASS",
+        "status": "abstain",
+        "value": null,
+        "sources": [],
+        "llm_used": false,
+        "decision": "abstencion",
+        "elapsed_s": 0.001
+      }
+    ],
+    "candidate_cases": [
+      {
+        "variant": "T60_triaje",
+        "check": "PASS",
+        "original_min": 225.55,
+        "candidate_min": 146.39
+      },
+      {
+        "variant": "T60_solicitudes",
+        "check": "PASS",
+        "original_min": 208.77,
+        "candidate_min": 154.71
+      },
+      {
+        "variant": "T0",
+        "check": "PASS",
+        "original_min": 304.43,
+        "candidate_min": 260.1
+      }
+    ],
+    "reject_non_artificial": true
+  },
+  "rag": {
+    "status": "PASS",
+    "results": {
+      "b04": {
+        "n": 24,
+        "positives": 16,
+        "negatives": 8,
+        "hit_top3": 15,
+        "top1": 15,
+        "abstentions": 8,
+        "correct": 23
+      },
+      "b05": {
+        "n": 16,
+        "positives": 8,
+        "negatives": 8,
+        "hit_top3": 8,
+        "top1": 8,
+        "abstentions": 8,
+        "correct": 16
+      }
+    },
+    "config": {
+      "backend": "FAISS IndexFlatIP",
+      "k": 3,
+      "threshold": 0.45,
+      "dimension": 384,
+      "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+      "corpus_sha256": "0f837aabbe583433dbcd0bd769236d6df1f1b18a653fe80522b1f3ebcf28960a",
+      "fusion": "RRF",
+      "rrf_constant": 60,
+      "lexical_threshold": 0.18,
+      "policy": "independent thresholds; rank agreement; lexical tie priority"
+    }
+  },
+  "qlora": {
+    "status": "NOT_RUN",
+    "reason": "No se indicó CP3 o hay fallos anteriores."
+  },
+  "status": "PASS_ENGINEERING"
+}

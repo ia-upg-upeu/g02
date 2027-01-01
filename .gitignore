@@ -59,3 +59,16 @@ Thumbs.db
 *.log
 *.pem
 *.key
+
+# CP4 restricted local assets
+private/
+.venv_r5/
+evidencias/validacion_local_R5.json
+
+# CP4 R6 - artefactos locales no publicables
+.venv_r6/
+.venv_cp4/
+private/
+**/embedding_snapshot/
+**/cas_catalog_r6.json
+**/validacion_local_R6.json

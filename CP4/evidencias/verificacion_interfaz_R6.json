@@ -1,0 +1,7 @@
+{
+  "javascript_syntax": "PASS",
+  "http_static_assets": "PASS",
+  "browser_interaction": "NOT_RUN",
+  "reason": "El ejecutable Chromium no está instalado en el entorno de preparación. La interacción visual queda pendiente de confirmación en Windows.",
+  "scope": "No se afirma validación visual completa."
+}
